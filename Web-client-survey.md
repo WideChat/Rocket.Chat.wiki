@@ -1,4 +1,4 @@
-This document describes features in the web client with an eye toward limiting functionality for a `Viasat Connect` version.  Some features can be disabled through permissions, and others will require dev work in order to remove them.  
+This document describes features in the web client that we would like to disable in a `Viasat Connect` version of the app.  Some features can be disabled through permissions, and others will require dev work in order to remove them.  
 
 [This issue upstream](https://forums.rocket.chat/t/the-ability-to-configure-what-user-preferences-options-are-visible-to-users/2382) begins a discussion for configurability in the `User Preferences` options. 
 
@@ -15,6 +15,15 @@ This document describes features in the web client with an eye toward limiting f
 
 [[images/DirectoryButton.png]]
 
-- The directory button allows the user to search all `channels` and all `users`.  We may want to disable that.
+- The directory button allows the user to search all `channels` and all `users`.  We may want to disable or limit the search scope to users with whom there are already open DMs, and channels that you own or are a part. Is there such thing as a `friends` search, or `invite friends` in the web client???
 
 [[images/Directory.png]]
+
+### Search
+
+[[images/MagnifyingGlass.png]]
+
+- The normal search does a global user search.  Do we want to limit that to only `friends` with whom we are already chatting?
+
+[[images/SearchView.png]]
+
