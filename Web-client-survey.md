@@ -1,4 +1,4 @@
-This document describes features in the web client that we would like to disable in a `Viasat Connect` version of the app.  Some features can be disabled through permissions, and others will require dev work in order to remove them.  
+This document describes features in the web client that we would like to disable, or questions whether we should disable, in a `Viasat Connect` version of the app.  Some features can be disabled through permissions, and others will require dev work in order to remove them. This is meant as a starting point to help organize the work on the web client.
 
 [This issue upstream](https://forums.rocket.chat/t/the-ability-to-configure-what-user-preferences-options-are-visible-to-users/2382) begins a discussion for configurability in the `User Preferences` options. 
 
