@@ -8,6 +8,12 @@ This document describes features in the web client that we would like to disable
 
 [[images/LoginPage.png]]
 
+### Home
+
+- We need new copy for the home page.
+
+[[images/Home.png]]
+
 ### Create New Channel
 
 [[images/CreateNewChannelButton.png]]
