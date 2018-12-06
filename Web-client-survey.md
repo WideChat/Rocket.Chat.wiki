@@ -41,3 +41,21 @@ This document describes features in the web client that we would like to disable
 
 [[images/ProfilePage.png]]
 
+##### Security
+
+- Do we want to allow users to configure 2FA?
+
+[[images/SecurityPage.png]]
+
+##### Integrations
+
+- What the heck is this?? We should remove it entirely.
+
+[[images/IntegrationsPage.png]]
+
+##### Personal Access Tokens
+
+- What the heck is this for??
+
+[[images/PersonalAccessTokens.png]]
+
