@@ -2,6 +2,12 @@ This document describes features in the web client that we would like to disable
 
 [This issue upstream](https://forums.rocket.chat/t/the-ability-to-configure-what-user-preferences-options-are-visible-to-users/2382) begins a discussion for configurability in the `User Preferences` options. 
 
+### Login
+
+- Only offer SSO option for login.  Does this pose a problem for the initial admin user?
+
+[[images/LoginPage.png]]
+
 ### Create New Channel
 
 [[images/CreateNewChannelButton.png]]
