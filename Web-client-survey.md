@@ -27,3 +27,17 @@ This document describes features in the web client that we would like to disable
 
 [[images/SearchView.png]]
 
+### My Account
+
+[[images/MyAccountButton.png]]
+
+##### Preferences
+
+- Make all options configurable by an admin.  Upstream issue [here](https://forums.rocket.chat/t/the-ability-to-configure-what-user-preferences-options-are-visible-to-users/2382)
+
+##### Profile
+
+- Only `Profile Picture` and `Delete my account` should be visible to the user because SSO will be solely responsible for profile information. None of the rest should be enabled or visible. Do we want a link to SSO from here???
+
+[[images/ProfilePage.png]]
+
