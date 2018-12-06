@@ -1,0 +1,3 @@
+This document describes features in the web client with an eye toward limiting functionalities for a Viasat Connect version.  Some features can be disabled through permissions, and others will require dev work in order to remove them.  
+
+[This issue upstream](https://forums.rocket.chat/t/the-ability-to-configure-what-user-preferences-options-are-visible-to-users/2382) begins a discussion for configurability in the `User Preferences` options. 
