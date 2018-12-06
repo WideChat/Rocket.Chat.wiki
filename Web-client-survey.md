@@ -5,4 +5,5 @@ This document describes features in the web client with an eye toward limiting f
 ### Create New Channel
 - Disable the ability to create public channels.  This can be done by an admin through permissions, but the option is still visible although greyed out.
 - `Read Only` and `Broadcast` are not currently configurable by an admin.
+
 [[images/CreateNewChannel.jpeg]]
