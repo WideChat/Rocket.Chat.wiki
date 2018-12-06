@@ -1,4 +1,4 @@
-This document describes features in the web client that we would like to disable, in a `Viasat Connect` version of the app. It also poses some questions where it is unclear. Some features can be disabled through permissions, and others will require dev work in order to remove them. This is meant as a starting point to help organize the work on the web client.
+This wiki describes features in the web client that we would like to disable, in a `Viasat Connect` version of the app. It also poses some questions where it is unclear. Some features can be disabled through permissions, and others will require dev work in order to remove them. This is meant as a starting point to help organize the work on the web client.
 
 This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, assets, etc.....
 
