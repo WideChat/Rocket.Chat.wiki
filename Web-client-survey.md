@@ -32,6 +32,7 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 [[images/DirectoryButton.png]]
 
 - The directory button allows the user to search all `channels` and all `users`.  We may want to disable or limit the search scope to users with whom there are already open DMs, and channels that you own or are a part. Is there such thing as a `friends` search, or `invite friends` in the web client???
+- _Current configurability: not configurable_
 
 [[images/Directory.png]]
 
@@ -40,6 +41,7 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 [[images/MagnifyingGlass.png]]
 
 - The normal search does a global user search.  Do we want to limit that to only `friends` with whom we are already chatting?
+- _Current configurability: not configurable_
 
 [[images/SearchView.png]]
 
@@ -66,12 +68,14 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 ##### Integrations
 
 - What the heck is this?? We should remove it entirely.
+- _Current configurability: not configurable_
 
 [[images/IntegrationsPage.png]]
 
 ##### Personal Access Tokens
 
 - What the heck is this for??
+- _Current configurability: not configurable_
 
 [[images/PersonalAccessTokens.png]]
 
