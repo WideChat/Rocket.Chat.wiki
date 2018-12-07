@@ -7,13 +7,14 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 ### Login
 
 - Only offer SSO option for login.  Does this pose a problem for the initial admin user?
-- _Current Configurability: email/password login fields can be disabled at Admin>Accounts>Show Default Login Form._
+- _Current configurability: email/password login fields can be disabled at Admin>Accounts>Show Default Login Form._
 
 [[images/LoginPage.png]]
 
 ### Home
 
 - We need new copy for the home page.
+- _Current configurability: home page text editable at Admin>Layout>Content._
 
 [[images/Home.png]]
 
