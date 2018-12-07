@@ -51,7 +51,7 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 
 ##### Profile
 
-- Only `Profile Picture` and `Delete my account` should be visible to the user because SSO will be solely responsible for profile information. None of the rest should be enabled or visible. Do we want a link to SSO from here???
+- Only `Profile Picture` and `Delete my account` should be configurable by the user because SSO will be solely responsible for profile information. None of the rest should be enabled, but they should be visible. Do we want a link to SSO from here???
 
 [[images/ProfilePage.png]]
 
