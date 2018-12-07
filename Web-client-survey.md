@@ -68,14 +68,14 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 
 ##### Integrations
 
-- What the heck is this?? We should remove it entirely.
+- This should not be in the menu unless we actually incorporate integrations.
 - _Current configurability: not configurable_
 
 [[images/IntegrationsPage.png]]
 
 ##### Personal Access Tokens
 
-- This is for creating API keys for rocketchat rest api. Presumably we don't want this visible for regular users.
+- This is for creating API keys for rocketchat rest api. We don't want this visible for regular users.
 - _Current configurability: not configurable_
 
 [[images/PersonalAccessTokens.png]]
