@@ -22,8 +22,8 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 
 [[images/CreateNewChannelButton.png]]
 
-- Disable the ability to create public channels.  This can be done by an admin through permissions, but the option is still visible although greyed out.
-- `Read Only` and `Broadcast` are not currently configurable by an admin. Do we want to disable them?
+- Disable the ability to create public channels as well as the `Read Only` and `Broadcast` channel properties.
+- _Current configurability: public channel creation can be disabled by role at Admin>Permissions. The setting toggle still shows up for the user but is greyed out with "Private Channel". `Read Only` and `Broadcast` are not currently configurable._
 
 [[images/CreateNewChannel.jpeg]]
 
