@@ -75,7 +75,7 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 
 ##### Personal Access Tokens
 
-- What the heck is this for??
+- This is for creating API keys for rocketchat rest api. Presumably we don't want this visible for regular users.
 - _Current configurability: not configurable_
 
 [[images/PersonalAccessTokens.png]]
