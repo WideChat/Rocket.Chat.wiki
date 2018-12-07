@@ -62,6 +62,7 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 ##### Security
 
 - Do we want to allow users to configure 2FA?
+- _Current configurability: the 2FA option can be made to go away for the client at Admin>Accounts>Two Factor Authentication. But "Security" remains in the menu after that even though it is then empty._
 
 [[images/SecurityPage.png]]
 
