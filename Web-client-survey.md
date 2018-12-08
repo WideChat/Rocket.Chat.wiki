@@ -56,6 +56,7 @@ This wiki does not address `Viasat Connect` look and feel issues, i.e. colors, a
 ##### Profile
 
 - Only `Profile Picture` and `Delete my account` should be configurable by the user because SSO will be solely responsible for profile information. None of the rest should be enabled, but they should be visible. Do we want a link to SSO from here???
+- _Current configurability: Name, Username, Email, and New Password can be made to be visible but greyed out. Fwiw changing profile picture can also be disabled here. Cannot remove `Resend Verification Email` via admin config, nor `Logout from other logged in locations`. In case it comes into play to remove it here, the `Delete my account` can be removed via admin config. We'll probably want to remove, or at worst edit the "Your Rocket.Chat administrator has disabled the changing of x" language that appears under the greyed out fields._
 
 [[images/ProfilePage.png]]
 
