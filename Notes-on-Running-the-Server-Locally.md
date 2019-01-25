@@ -10,7 +10,7 @@ There are a number of ways to view and interact with mongodb. Just noting [Robo 
 
 * Before building the client, set the following in /app/src/main/java/chat/rocket/android/helper/Constants.kt:
 
-    const val WIDECHAT_DEV = false
+    const val WIDECHAT_DEV = true
 
 This makes it so the client can login to non-prod servers.
 
