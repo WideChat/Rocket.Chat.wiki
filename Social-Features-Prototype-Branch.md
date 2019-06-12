@@ -8,6 +8,7 @@ It is intended to be a shared branch where the social features team can work col
 - No circleCI.
 
 #### Public RC Server Instance on Ec2 in our AWS account
+Devs might have to coordinate so that only one person is working on the instance at a time.
 ##### SSH and port 3000 access is enable
 - ```ssh -i "rc_social_instance.pem" ubuntu@ec2-54-162-70-156.compute-1.amazonaws.com```
 - Contact Eric.Rosenthal for the pem file.
