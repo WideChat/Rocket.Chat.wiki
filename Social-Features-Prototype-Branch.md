@@ -12,7 +12,7 @@ It is intended to be a shared branch where the social features team can work col
 - ```ssh -i "rc_social_instance.pem" ubuntu@ec2-54-162-70-156.compute-1.amazonaws.com```
 - Contact Eric.Rosenthal for the pem file.
 
-- Work here to sync the social_features_branch and start RC server. ```cd /home/Ubuntu/Rocket.Chat```
+- ```cd /home/Ubuntu/Rocket.Chat``` Work here to sync the social_features_branch and start RC server.
 - ```git pull origin social_features_prototype```
 - ```meteor npm start``` [RC developer guides quick start](https://rocket.chat/docs/developer-guides/quick-start/)
 - Connect to the server instance here: [http://54.162.70.156:3000](http://54.162.70.156:3000)
