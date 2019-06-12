@@ -1,5 +1,5 @@
 #### Shared development branch
-```WideChat/social_features_prototype``` is a branch that is tracking and created off of ```RocketChat/develop```.
+```WideChat/social_features_prototype``` is a branch that is tracking/created off of ```RocketChat/develop```.
 
 It is intended to be a shared branch where the social features team can work collaboratively by merging their features in progress, and deploying to a public server so we can see how the features look and work together. 
 - https://github.com/WideChat/Rocket.Chat/tree/social_features_prototype
