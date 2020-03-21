@@ -5,3 +5,5 @@
 `sudo npm install n -g`
 `sudo n stable`
 - npm must also be updated to 6.X.X
+
+After running if still some modules are missing. Try installing those modules separately.
