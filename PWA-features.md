@@ -18,4 +18,4 @@ This wiki contains the features implemented in the PWA version of Rocket.chat, i
 
 9. Add cypress test for PWA. [File/Commit](https://github.com/WideChat/Rocket.Chat/commit/f8dfd9f84a2c87370eda8360f4089bf9fad1d3bf) for reference.
 
-**NOTE:** The reference files/commits are old, and provide source files modified for the corresponding feature. 
+**NOTE:** The reference files/commits are old, and mentioned here only to provide source files modified for the corresponding feature. 
