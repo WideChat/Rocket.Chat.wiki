@@ -10,6 +10,6 @@ This wiki contains the features implemented in the PWA version of Rocket.chat, i
 | 6 |Increase font, move reconnection status to bottom. Files/Commits([font](https://github.com/WideChat/Rocket.Chat/commit/fe4bd86ce06d72b522447ebda9deb94cd3486c57) [status](https://github.com/WideChat/Rocket.Chat/commit/dcb50dd900c9ff8adc9ce76cf10acca0bf799348)) for reference.||
 | 7 |Improve chatroom UI, add search messages, header colour, message action on touch. Files/Commits([search](https://github.com/WideChat/Rocket.Chat/commit/d5943a2bc7d9f3e5baac0b8ea0738da0f4ea6d06), [touch](https://github.com/WideChat/Rocket.Chat/commit/b2653100f3c75e1d1be15c51fba0003777030ae1)) for reference.||
 | 8 |Add share functionality. [File/Commit](https://github.com/WideChat/Rocket.Chat/commit/c257080684f0d7076a04c83c6a7308b638ee8d74) for reference.||
-| 9 |Add cypress test for PWA. [File/Commit](https://github.com/WideChat/Rocket.Chat/commit/f8dfd9f84a2c87370eda8360f4089bf9fad1d3bf) for reference.||
+| 9 |Cache Roles. Add cypress test for PWA. [File/Commit](https://github.com/WideChat/Rocket.Chat/commit/f8dfd9f84a2c87370eda8360f4089bf9fad1d3bf) for reference.||
 
 **NOTE:** The reference files/commits are old, and mentioned here only to provide source files modified for the corresponding feature. 
