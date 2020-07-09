@@ -1,4 +1,4 @@
-### This server will host an instance of Rocket Chat that represents all the work related to the Dialog Flow/ Salesforce / bot integration GSOC 2020 projects.
+#### This server will host an instance of Rocket Chat that represents all the work related to the Dialog Flow/ Salesforce / bot integration GSOC 2020 projects.
 
 * Branch TBD
 
