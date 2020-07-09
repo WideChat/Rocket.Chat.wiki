@@ -16,7 +16,7 @@ You can find a detailed discussion under [issue #307](https://github.com/WideCha
 Detailed discussion under [issue #305](https://github.com/WideChat/Rocket.Chat/issues/305)
 
 ## Survey for user journey Mapping
-Wanted to conduct user interviews but it wasn't feasible so thought of collecting insights through this [open-ended survey](https://docs.google.com/forms/d/e/1FAIpQLSdUIC_k_ounQBBZx_027RcAMT3FVaoTRk3ewcsLIxnpe5AXmw/viewform) circulated to a small pool of people through which we could create a less detailed survey asking only things which are relevant and the previous survey would make sure we leave no lose ends.
+Wanted to conduct user interviews but it wasn't feasible so thought of collecting insights through this [open-ended survey](https://docs.google.com/forms/d/e/1FAIpQLSdUIC_k_ounQBBZx_027RcAMT3FVaoTRk3ewcsLIxnpe5AXmw/viewform) circulated to a small pool of RC users through which we could create a less detailed survey to a larger pool of users asking only things which are relevant and the previous survey would make sure we leave no lose ends.
 
 ## Research through card sorting method
 Created a card sort studies taking feedback from Ivan.
