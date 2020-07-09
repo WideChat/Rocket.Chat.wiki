@@ -5,7 +5,7 @@
 #### Public RC Server Instance on Ec2 in our AWS account
 
 ##### SSH and port 3000 access is enable
-- ```ssh -i "rc_social_instance.pem" ec2-54-81-139-165.compute-1.amazonaws.com```
+- ```ssh -i "rc_social_instance.pem" ubuntu@ec2-54-81-139-165.compute-1.amazonaws.com```
 - Contact Eric.Rosenthal for the pem file.
 
 - ```cd /home/Ubuntu/Rocket.Chat``` Work here to sync the branch and start RC server.
