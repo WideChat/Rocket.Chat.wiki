@@ -1,0 +1,10 @@
+### Livechat widget
+
+Wireframes for Character limit
+![character limit](https://user-images.githubusercontent.com/47213420/88195594-d6715d80-cc5d-11ea-9ecc-16185be91972.png)
+
+Alternatives for options as suggested by ona.
+![options alternative](https://user-images.githubusercontent.com/47213420/88195559-cf4a4f80-cc5d-11ea-8b3b-2a92cd156189.png)
+
+Disabled text field UI
+![Livechat- Quick reply](https://user-images.githubusercontent.com/47213420/88195602-d8d3b780-cc5d-11ea-8ff1-e2e5fb3c69a3.png)
