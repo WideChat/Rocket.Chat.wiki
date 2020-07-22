@@ -8,3 +8,6 @@ Alternatives for options as suggested by ona.
 
 Disabled text field UI
 ![Livechat- Quick reply](https://user-images.githubusercontent.com/47213420/88195602-d8d3b780-cc5d-11ea-8ff1-e2e5fb3c69a3.png)
+
+Change deptt UI
+![Livechat- Change department](https://user-images.githubusercontent.com/47213420/88196420-cc039380-cc5e-11ea-959b-0c7191f773f3.png)
