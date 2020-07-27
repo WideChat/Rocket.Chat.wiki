@@ -17,4 +17,4 @@ Change deptt UI
 ### RC PWA Chatroom
 Analyzing all the collected data including TCTSY survey, found out that many people were facing trouble locating threads and discussions. So I've mainly tried to solve that problem.
 
-![](https://user-images.githubusercontent.com/47213420/88496448-c3061f80-cfda-11ea-9bad-0d42b94f71f8.png)
+![](https://user-images.githubusercontent.com/47213420/88542493-240e1180-d034-11ea-8720-f6415b6e9fd8.png)
