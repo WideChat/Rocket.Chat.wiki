@@ -29,3 +29,6 @@ As far as I understand it is a good feature because as Flora's survey results su
 
 Please find the detailed discussions in the issue [#361](https://github.com/WideChat/Rocket.Chat/issues/361): 
 [Fastrack] propose a few obvious changes to the composer and chatroom view
+
+## Placement for the items of the three-dot menu
+![](https://user-images.githubusercontent.com/47213420/88932132-4f466a00-d29b-11ea-8c05-b4cf27c85f53.png)
