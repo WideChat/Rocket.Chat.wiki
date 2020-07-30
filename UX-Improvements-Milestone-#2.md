@@ -22,4 +22,7 @@ Analyzing all the collected data including TCTSY survey, found out that many peo
 ## Exploration with chat bubbles 
 
 ![](https://user-images.githubusercontent.com/47213420/88865345-431fc580-d225-11ea-9475-925ea480e083.png)
-Link to the issue https://github.com/WideChat/Rocket.Chat/issues/361
+
+## Discussions in the chatroom 
+As far as I understand it is a good feature because as Flora's survey results suggest, that people stop using RC because they face difficulty finding the topics that concern them. Threads are a great way to keep the discussions related to one topic in the same place but they don't provide options like replying to a particular message, react on it, or create another thread inside that thread. For example, We may consider a channel dedicated to RC GSoC discussions. GSoC has a lot of ongoing projects, and we can create separate discussions under the GSoC channel covering all the projects that are going on. It helps in keeping similar information in one place. So basically IMO, a discussion is like a subchannel under a parent channel. Much similar to the relation of the project boards and issues in Github.
+Please find the detailed discussions in the issue #361
