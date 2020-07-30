@@ -22,3 +22,4 @@ Analyzing all the collected data including TCTSY survey, found out that many peo
 ## Exploration with chat bubbles 
 
 ![](https://user-images.githubusercontent.com/47213420/88865345-431fc580-d225-11ea-9475-925ea480e083.png)
+Link to the issue https://github.com/WideChat/Rocket.Chat/issues/361
