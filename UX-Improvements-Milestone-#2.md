@@ -18,3 +18,7 @@ Change deptt UI
 Analyzing all the collected data including TCTSY survey, found out that many people were facing trouble locating threads and discussions. So I've mainly tried to solve that problem.
 
 ![](https://user-images.githubusercontent.com/47213420/88542493-240e1180-d034-11ea-8720-f6415b6e9fd8.png)
+
+## Exploration with chat bubbles 
+
+![](https://user-images.githubusercontent.com/47213420/88865345-431fc580-d225-11ea-9475-925ea480e083.png)
