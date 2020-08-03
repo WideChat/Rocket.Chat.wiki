@@ -33,4 +33,5 @@ Please find the detailed discussions in the issue [#361](https://github.com/Wide
 ## Placement for the items of the three-dot menu
 ![](https://user-images.githubusercontent.com/47213420/88932132-4f466a00-d29b-11ea-8c05-b4cf27c85f53.png)
 
-![](https://user-images.githubusercontent.com/47213420/88865345-431fc580-d225-11ea-9475-925ea480e083.png)
+### Link to figma
+https://www.figma.com/file/pY2aX4rYDuxiQ51cgL8Sy7/Untitled?node-id=78%3A0
