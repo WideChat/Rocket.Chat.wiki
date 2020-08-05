@@ -18,6 +18,7 @@ Change deptt UI
 
 ### card sort study analysis
 Card Sort Study
+
 Goal: to find out frequently used functionalities that are most important to our users. 
 Progress: I conducted 2 card sort studies. One for the first time users asking them how they group things to make the IA more intuitive for the first-time users. And one for the frequent users asking what features they used the most. 
 The main idea behind conducting this study was to clear the clutter on small portions and spread out or remove the icons/ options and put it behind more number of clicks to make the more important functions upfront and easily accessible. 
