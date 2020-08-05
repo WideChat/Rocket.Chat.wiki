@@ -17,7 +17,6 @@ Change deptt UI
 ## RC PWA Chatroom
 
 ### card sort study analysis
-Card Sort Study
 
 Goal: to find out frequently used functionalities that are most important to our users. 
 Progress: I conducted 2 card sort studies. One for the first time users asking them how they group things to make the IA more intuitive for the first-time users. And one for the frequent users asking what features they used the most. 
