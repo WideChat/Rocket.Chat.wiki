@@ -1,4 +1,4 @@
-### Livechat widget
+## Livechat widget
 
 Wireframes for Character limit
 ![character limit](https://user-images.githubusercontent.com/47213420/88195594-d6715d80-cc5d-11ea-9ecc-16185be91972.png)
@@ -14,8 +14,19 @@ Change deptt UI
 
 
 
-### RC PWA Chatroom
-Analyzing all the collected data including TCTSY survey, found out that many people were facing trouble locating threads and discussions. So I've mainly tried to solve that problem.
+## RC PWA Chatroom
+
+### card sort study analysis
+Card Sort Study
+Goal: to find out frequently used functionalities that are most important to our users. 
+Progress: I conducted 2 card sort studies. One for the first time users asking them how they group things to make the IA more intuitive for the first-time users. And one for the frequent users asking what features they used the most. 
+The main idea behind conducting this study was to clear the clutter on small portions and spread out or remove the icons/ options and put it behind more number of clicks to make the more important functions upfront and easily accessible. 
+![Frame 55](https://user-images.githubusercontent.com/47213420/89433258-be223800-d75f-11ea-98e9-072d355b7005.png)
+
+Conclusion: This summary gives us quite an idea of what features do people actually use and what is just acquiring unnecessary space on the screen. 
+Inside the chatroom, Threads, discussions, and mentions were the most frequently used functionalities. And another survey concludes that people really face trouble locating the discussions or threads they are interested in. Using this result, I tried to find a way to show the most important features upfront and keep them more accessible as well as remove the unnecessary features from the main screen. 
+
+Analyzing all the collected data including the results from the card sort TCTSY survey, we reached to a conclusion that many people were facing trouble locating threads and discussions. So I've mainly tried to solve that problem.
 
 ![](https://user-images.githubusercontent.com/47213420/88542493-240e1180-d034-11ea-8720-f6415b6e9fd8.png)
 
