@@ -49,3 +49,10 @@ https://www.figma.com/file/pY2aX4rYDuxiQ51cgL8Sy7/Untitled?node-id=78%3A0
 
 ### Explorations with chat bubbles
 ![Frame 64 (1)](https://user-images.githubusercontent.com/47213420/89929362-c75f4900-dc26-11ea-8086-29e558a83c0e.png)
+
+
+I tested this design on 3 of my friends and figured out that they expected that typing on the search will find them threads and discussions including the typed keywords too. 
+So maybe we should show these too. Is that possible with a PWA. This level of search?
+
+![Frame 65](https://user-images.githubusercontent.com/47213420/89931715-368a6c80-dc2a-11ea-8ed4-9984fa9dddb6.png)
+
