@@ -45,7 +45,13 @@ Please find the detailed discussions in the issue [#361](https://github.com/Wide
 ![](https://user-images.githubusercontent.com/47213420/88932132-4f466a00-d29b-11ea-8c05-b4cf27c85f53.png)
 
 ### Link to figma
+**For Alternative iterations**
+
 https://www.figma.com/file/pY2aX4rYDuxiQ51cgL8Sy7/Untitled?node-id=78%3A0
+
+**For Final Wireframes**
+
+https://www.figma.com/file/B7VC8Bc9emWyAo7nasTxKd/RC-mobile-PWA-final?node-id=0%3A1
 
 ### Explorations with chat bubbles
 ![Frame 64 (1)](https://user-images.githubusercontent.com/47213420/89929362-c75f4900-dc26-11ea-8086-29e558a83c0e.png)
