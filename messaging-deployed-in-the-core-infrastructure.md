@@ -40,3 +40,9 @@
 * The messaging app hostname is configured as a parameter in the pipeline.
 * We use the viasat.io CLI to configure CNAME records which will point at the NLB in AWS where our core-infrastructure clusters can be reached.
 * The hostname should use this convention messaging.`infrastructure-name`.viasat.io  (exs. messaging.vega-dev.viasat.io, messaging.vega-preprod.viasat.io)
+
+#### Certs
+* A kubernetes tls secret must be configured manually for now.
+* Create a new cert in digicert if needed.
+* The keyfile and the cert file should be on your local machine in this repo under a directory named `secrets`.  These files will not be versioned in git.
+* Run this command: `kubectl create secret tls messaging-viasat-cert --cert=./secrets/dev-veranda-viasat-io-bundle.crt --key=./secrets/veranda-dev-key.key --namespace TBD`
