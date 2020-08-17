@@ -33,7 +33,8 @@
             "Resource": "arn:aws:s3:::vega-dev-messaging-mongobackups/*"
         }
     ]
-}```
+}
+```
 
 ### Hostname
 * The messaging app hostname is configured as a parameter in the pipeline.
