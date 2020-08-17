@@ -20,7 +20,7 @@
             "Sid": "VisualEditor0",
             "Effect": "Allow",
             "Action": "s3:ListBucket",
-            "Resource": "arn:aws:s3:::vega-dev-verandamongodumpbackup2"
+            "Resource": "arn:aws:s3:::vega-dev-messaging-mongobackups"
         },
         {
             "Sid": "VisualEditor1",
@@ -30,7 +30,7 @@
                 "s3:GetObject",
                 "s3:DeleteObject"
             ],
-            "Resource": "arn:aws:s3:::vega-dev-verandamongodumpbackup2/*"
+            "Resource": "arn:aws:s3:::vega-dev-messaging-mongobackups/*"
         }
     ]
 }```
