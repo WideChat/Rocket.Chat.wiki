@@ -9,7 +9,7 @@
 * TODO: another pipeline for on demand mongo restore jobs 
 
 #### Backup job requirements
-* Backup cron jobs rely on an s3 bucket which is for the moment will be manually created in the AWS console.
+* Backup cron jobs rely on an s3 bucket which, for the moment, will be manually created in the AWS console.
 * Bucket naming convention is '<infrastructure-name>-messaging-mongobackups'  (exs. vega-dev-messaging-mongobackups, vega-preprod-messaging-mongobackups)
 * The rancher-role in AWS IAM must include a policy which will allow access from the cluster to the bucket.
 * Manually create this policy and attach it to the rancher-role
