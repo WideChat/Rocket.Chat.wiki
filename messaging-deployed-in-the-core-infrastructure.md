@@ -13,7 +13,7 @@
 * Bucket naming convention is '<infrastructure-name>-messaging-mongobackups'  (exs. vega-dev-messaging-mongobackups, vega-preprod-messaging-mongobackups)
 * The rancher-role in AWS IAM must include a policy which will allow access from the cluster to the bucket.
 * Manually create this policy and attach it to the rancher-role
-    - ```{
+```{
     "Version": "2012-10-17",
     "Statement": [
         {
