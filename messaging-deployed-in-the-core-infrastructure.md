@@ -34,3 +34,8 @@
         }
     ]
 }```
+
+### Hostname
+* The messaging app hostname is configured as a parameter in the pipeline.
+* We use the viasat.io CLI to configure CNAME records which will point at the NLB in AWS where our core-infrastructure clusters can be reached.
+* The hostname should use this convention messaging.`infrastructure-name`.viasat.io  (exs. messaging.vega-dev.viasat.io, messaging.vega-preprod.viasat.io)
