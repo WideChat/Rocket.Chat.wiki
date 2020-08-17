@@ -45,4 +45,4 @@
 * A kubernetes tls secret must be configured manually for now.
 * Create a new cert in digicert if needed.
 * The keyfile and the cert file should be on your local machine in this repo under a directory named `secrets`.  These files will not be versioned in git.
-* Run this command: `kubectl create secret tls messaging-viasat-cert --cert=./secrets/dev-veranda-viasat-io-bundle.crt --key=./secrets/veranda-dev-key.key --namespace TBD`
+* Run this command: `kubectl create secret tls messaging-viasat-cert --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace TBD`
