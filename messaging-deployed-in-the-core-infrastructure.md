@@ -56,6 +56,7 @@
 * Create a new cert in digicert if needed.
 * The keyfile and the cert file should be on your local machine in this repo under a directory named `secrets`.  These files will not be versioned in git.
 * Run this command: `kubectl create secret tls messaging-tls --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace messaging`
+* TODO: host these secrets in lastpass
 
 ### Restore a backup from s3
 * Run these two files in this order to restore mongodb from an archive in S3:
