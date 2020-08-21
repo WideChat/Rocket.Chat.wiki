@@ -8,6 +8,11 @@
 * One pipeline deploys the app, and one deploys the mongodb backup cronjobs, pods, and configurations.
 * TODO: another pipeline for on demand mongo restore jobs 
 
+## Persistent backup pod
+* After running the mongodb backup pipeline you must manually deploy a persistent backup pod with kubectl from your local machine. This pod cannot be managed by spinnaker because spinnaker appends a version string to the pod name, which makes it impossible for the skbn cronjob to know the pod name in advance. SKBN is used to transfer the mongodump to the s3 bucket. 
+* `kubectl apply -f backup_pv_pod.yaml`
+* Note: verify and edit if necessary, the namespace in the backup_pv_pod.yaml file before running the above command.   
+
 #### Backup job requirements
 * Backup cron jobs rely on an s3 bucket which, for the moment, will be manually created in the AWS console.
 * Bucket naming convention is "`infrastructure-name`-messaging-mongobackups"  (exs. vega-dev-messaging-mongobackups, vega-preprod-messaging-mongobackups)
