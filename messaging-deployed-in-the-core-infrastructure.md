@@ -8,6 +8,11 @@
 * One pipeline deploys the app, and one deploys the mongodb backup cronjobs, pods, and configurations.
 * TODO: another pipeline for on demand mongo restore jobs 
 
+### Prerequisites
+* Before running the deploy pipeline you must manually deploy a configmap into the cluster/namespace that contains the mongodb secrets that will be baked into the values.yaml file at the time of deployment.
+* You can find this file in s3://<environment-name>-spinnaker-secrets (ex. vega-preprod-spinnaker-secrets)
+* Download the file to your local machine and run `kubectl apply -f mongodb_config_for_helm.yaml`
+
 ### Persistent backup pod
 * After running the mongodb backup pipeline you must manually deploy a persistent backup pod with kubectl from your local machine. This pod cannot be managed by spinnaker because spinnaker appends a version string to the pod name, which makes it impossible for the skbn cronjob to know the pod name in advance. SKBN is used to transfer the mongodump to the s3 bucket. 
 * `kubectl apply -f backup_pv_pod.yaml`
