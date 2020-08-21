@@ -8,7 +8,7 @@
 * One pipeline deploys the app, and one deploys the mongodb backup cronjobs, pods, and configurations.
 * TODO: another pipeline for on demand mongo restore jobs 
 
-## Persistent backup pod
+### Persistent backup pod
 * After running the mongodb backup pipeline you must manually deploy a persistent backup pod with kubectl from your local machine. This pod cannot be managed by spinnaker because spinnaker appends a version string to the pod name, which makes it impossible for the skbn cronjob to know the pod name in advance. SKBN is used to transfer the mongodump to the s3 bucket. 
 * `kubectl apply -f backup_pv_pod.yaml`
 * Note: verify and edit if necessary, the namespace in the backup_pv_pod.yaml file before running the above command.   
@@ -51,3 +51,9 @@
 * Create a new cert in digicert if needed.
 * The keyfile and the cert file should be on your local machine in this repo under a directory named `secrets`.  These files will not be versioned in git.
 * Run this command: `kubectl create secret tls messaging-tls --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace messaging`
+
+### Restore a backup from s3
+* Run these two files in this order to restore mongodb from an archive in S3:
+* `kubectl create -f yamls/skbn-mongo-restore-job.yml`
+* `kubectl create -f yamls/mongo-restore-job.yml`
+    - NOTE: you must first manually edit the src file at line 29 to reflect the actual archive name you want to restore.
