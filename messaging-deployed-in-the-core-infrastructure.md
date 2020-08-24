@@ -10,6 +10,7 @@
 * Run the pipeline in spinnaker `messaging_deploy`
 * Run the pipeline in spinnaker `mongo_backup_deploy`
 * `kubectl apply -f backup_pv_pod.yaml`
+* Attach the backup IAM policy to the rancher role as described below under `Backup job requirements`
 
 ### Pipelines
 * There are two pipelines available in spinnaker under the Application name 'messaging'
