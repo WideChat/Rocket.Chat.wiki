@@ -9,7 +9,7 @@
 * `kubectl create secret tls messaging-tls --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace messaging`
 * Run the pipeline in spinnaker `messaging_deploy`
 * Run the pipeline in spinnaker `mongo_backup_deploy`
-* kubectl apply -f backup_pv_pod.yaml
+* `kubectl apply -f backup_pv_pod.yaml`
 
 ### Pipelines
 * There are two pipelines available in spinnaker under the Application name 'messaging'
