@@ -3,6 +3,13 @@
 * The pipeline configurations can be found [here](https://git.viasat.com/vega/messaging/tree/master/pipelines)
 * The deployment files referenced in the pipelines can be found [here](https://git.viasat.com/vega/messaging/tree/master/deployment)
 
+## tl;dr
+* Use [rancher](https://console.aws.rancher.viasat.io/p/c-brd8d:p-zt82m/ns) to create a namespace `messaging` 
+* `kubectl apply -f mongodb_config_for_helm.yaml`
+* `kubectl create secret tls messaging-tls --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace messaging`
+* Run the pipeline in spinnaker `messaging_deploy`
+* Run the pipeline in spinnaker `mongo_backup_deploy`
+
 ### Pipelines
 * There are two pipelines available in spinnaker under the Application name 'messaging'
 * One pipeline deploys the app, and one deploys the mongodb backup cronjobs, pods, and configurations.
