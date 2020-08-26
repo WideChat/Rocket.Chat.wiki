@@ -1,0 +1,3 @@
+The chatbot customer care team will be using our messaging server as its bot client frontend to replace the current Neuroflash client.  Specifically it will be leveraging `Omnichannel`, with the `Livechat Widget`, a `Dialogflow` and a `Salesforce Integration` app. 
+
+Full documentation of server side configurations and requirements [here](https://wiki.viasat.com/display/ACC/Rocket.Chat+Client#Rocket.ChatClient-ServerConfiguration)
