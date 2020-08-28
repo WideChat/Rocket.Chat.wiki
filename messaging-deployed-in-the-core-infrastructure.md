@@ -18,8 +18,9 @@
 * TODO: another pipeline for on demand mongo restore jobs 
 
 ### Prerequisites
+#### Mongodb Secrets
 * Before running the deploy pipeline you must manually deploy a configmap into the cluster/namespace that contains the mongodb secrets that will be baked into the values.yaml file at the time of deployment.
-* You can find this file in s3://environment-name-spinnaker-secrets (ex. vega-preprod-spinnaker-secrets)
+* You can find this file in s3://environment-name-spinnaker-secrets (ex. vega-preprod-spinnaker-secrets) or the secrets in lastpass under the `Shared-Vega` directory.
 * Download the file to your local machine and run `kubectl apply -f mongodb_config_for_helm.yaml`
 
 ### Persistent backup pod
