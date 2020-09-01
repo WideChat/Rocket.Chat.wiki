@@ -1,3 +1,5 @@
+[Link to Milestone 1](https://github.com/WideChat/Rocket.Chat/wiki/UX-Improvements-(Milestone-%231-Summary))
+
 ## Livechat widget
 
 Wireframes for Character limit
