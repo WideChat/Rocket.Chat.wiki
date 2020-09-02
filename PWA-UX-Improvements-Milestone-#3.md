@@ -11,4 +11,3 @@ The games will be limited to channels only. I was thinking of adding game rooms 
 ![Frame 86](https://user-images.githubusercontent.com/47213420/92044536-1585e900-ed9c-11ea-8076-fa53cb92ec60.png)
 
 These are some of the initial wireframes I was working on and there's a lot to do on these. So all suggestions are welcome.  
-@ear-dev
