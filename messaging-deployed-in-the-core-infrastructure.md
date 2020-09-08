@@ -73,3 +73,9 @@
 * `kubectl create -f yamls/skbn-mongo-restore-job.yml`
 * `kubectl create -f yamls/mongo-restore-job.yml`
     - NOTE: you must first manually edit the src file at line 29 to reflect the actual archive name you want to restore.
+
+### Push new docker images from ECR to Artifactory
+Docker images are pushed directly from github actions to our ECR repositories in AWS on the Verana-dev and Veranda-prod accounts. In order to use them with spinnaker they have to be pushed manually to Artifactory.  We can do this with the `kluster` tool found [here](https://git.viasat.com/vega/kluster)
+
+* Make sure that your kubectl config is pointing at either the dev or prod cluster. 
+* ex: `./kluster pod -n widechat -cmd artifactory_push -tag pr-num-157 --new_tag latest`
