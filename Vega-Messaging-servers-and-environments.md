@@ -3,6 +3,7 @@
 * The `Livechat Widget` will also be used and embedded into various Viasat customer facing applications as the chatbot client for customer support.
 
 ### Environments and instances
+* `livechat.viasatconnect.com` - dev server managed by David Lassalle, used for livechat development work.
 * `dev.veranda.viasat.io` - our current server, used for development team communication, testing, etc...
 * `veranda.viasat.io` - another development server where we will be testing container integration and other things. (This might be a good testbed for the WEB PUSH integrations when we are ready to test with a real container)
 * `messaging.vega-dev.viasat.io` - a dev instance being used to test deployments and configurations in the new infrastructures being managed by the Vega core-infrastructure team. 
