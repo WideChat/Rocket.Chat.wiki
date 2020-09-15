@@ -1,5 +1,6 @@
 ### NOTE: We will not be using the name `Viasat Connect` for our servers any more.  
 * Our Rocketchat instances will now be known as `Vega Messaging` and the PWA eventually embedded into one or more `containers`, based on the Viasat Browser.  
+* The `Livechat Widget` will also be used and embedded into various Viasat customer facing applications as the chatbot client for customer support.
 
 ### Environments and instances
 * dev.veranda.viasat.io - our current server, used for development team communication, testing, etc...
