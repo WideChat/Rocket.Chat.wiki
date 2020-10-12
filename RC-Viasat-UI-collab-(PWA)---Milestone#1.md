@@ -1,6 +1,6 @@
 ![Frame 94 (1)](https://user-images.githubusercontent.com/47213420/95745312-7ca78f00-0cb2-11eb-9dca-628dc4385aab.png)
-![Frame 91 (4)](https://user-images.githubusercontent.com/47213420/95745443-b8daef80-0cb2-11eb-98da-1a5380c6a195.png)
 
+![Frame 91 (4)](https://user-images.githubusercontent.com/47213420/95745615-08b9b680-0cb3-11eb-8aed-09f395c98b95.png)
 
 **reply button in threads**
 
