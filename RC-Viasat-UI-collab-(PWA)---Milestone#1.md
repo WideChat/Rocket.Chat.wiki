@@ -13,7 +13,7 @@ After a little discussion we've come to a conclusion that threads are important 
 
 When I use threads as a user, I don't think it's important for me to know who participated in the thread but what the discussion was about, latest message time maybe, the number of messages, and what conclusion it gave, knowing these facts are more important. 
 
-![Frame 93](https://user-images.githubusercontent.com/47213420/95469375-36de8400-099d-11eb-8c22-d0f19be9e4a5.png)
+![Frame 93 (1)](https://user-images.githubusercontent.com/47213420/95978293-97574080-0e37-11eb-8bd6-4e85004b2846.png)
 
 We can keep one avatar besides the latest message, if that's possible.
 
