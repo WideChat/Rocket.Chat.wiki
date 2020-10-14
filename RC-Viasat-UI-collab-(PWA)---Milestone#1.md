@@ -10,7 +10,5 @@ When I use threads as a user, I don't think it's important for me to know who pa
 
 We can keep one avatar besides the latest message, if that's possible.
 
-![Android - 44](https://user-images.githubusercontent.com/47213420/95474851-3cd76380-09a3-11eb-91c7-5585dbfa1f26.png)
+![Frame 95](https://user-images.githubusercontent.com/47213420/95975376-b522a680-0e33-11eb-8890-d3dce06572d6.png)
 
-
-This is a more obvious representation but I'm not sure if this aligns with the rest of our UI
