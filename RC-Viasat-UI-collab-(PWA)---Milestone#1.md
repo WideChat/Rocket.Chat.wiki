@@ -1,3 +1,10 @@
+![Frame 69](https://user-images.githubusercontent.com/47213420/94936922-8bd95080-04ec-11eb-8128-85210f2534a1.png)
+
+I understand that the utility of the threads icon being in the header beside the search icon was to notify users of new threads as they appear. 
+My suggestion: We can use this search button itself for notifying about any new messages. the only disadvantage of this I can see is that it might feel a little weird for the new users to see a red alert on the search icon. 
+
+After a little discussion we've come to a conclusion that threads are important for the users and cannot be kept behind clicks. So we need to put a threads icon beside the search icon in the header. But I'm not sure if search and threads have equal priority that we're keeping them side by side. I think it might lead to some confusion and we may think on these line a bit more.
+
 ![Frame 94 (1)](https://user-images.githubusercontent.com/47213420/95745312-7ca78f00-0cb2-11eb-9dca-628dc4385aab.png)
 
 ![Frame 91 (5)](https://user-images.githubusercontent.com/47213420/95745778-4ae2f800-0cb3-11eb-9866-e6fa3cf74a3b.png)
