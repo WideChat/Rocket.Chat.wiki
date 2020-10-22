@@ -21,3 +21,6 @@ We can keep one avatar besides the latest message, if that's possible.
 
 **Landing page**
 ![Frame 104](https://user-images.githubusercontent.com/47213420/96883182-bb50fc80-149d-11eb-86d2-a4d84d301013.png)
+
+![Frame 86 (3)](https://user-images.githubusercontent.com/47213420/96884201-e1c36780-149e-11eb-8b3a-eb54e9159c84.png)
+
