@@ -22,7 +22,7 @@ We can keep one avatar besides the latest message, if that's possible.
 ![Frame 82 (3)](https://user-images.githubusercontent.com/47213420/96978223-c22e4c80-153b-11eb-8cb3-874a365b7d96.png)
 
 
-**Landing page**
+**Landing page (Using accordion for the channels and DMs list)**
 ![Frame 104](https://user-images.githubusercontent.com/47213420/96883182-bb50fc80-149d-11eb-86d2-a4d84d301013.png)
 
 ![Frame 86 (3)](https://user-images.githubusercontent.com/47213420/96884201-e1c36780-149e-11eb-8b3a-eb54e9159c84.png)
