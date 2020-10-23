@@ -29,3 +29,6 @@ We can keep one avatar besides the latest message, if that's possible.
 
 ![Frame 86 (3)](https://user-images.githubusercontent.com/47213420/96884201-e1c36780-149e-11eb-8b3a-eb54e9159c84.png)
 
+***A quick comparison of the landing pages***
+
+![Frame 105](https://user-images.githubusercontent.com/47213420/96998298-d7fa3c80-1550-11eb-95b1-61ddfd3c9c6f.png)
