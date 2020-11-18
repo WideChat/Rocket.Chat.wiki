@@ -2,7 +2,7 @@
 * The messaging app can be deployed in the core-infrastructure through spinnaker.
 * The pipeline configurations can be found [here](https://git.viasat.com/vega/messaging/tree/master/pipelines)
 * The deployment files referenced in the pipelines can be found [here](https://git.viasat.com/vega/messaging/tree/master/deployment)
-* The docker image you want to deploy must be available in `vega-docker-dev.docker.artifactory.viasat.com/messaging:<tag_name>`
+* The docker image you want to deploy must be available in `vega-docker-<dev, preprod, or prod>.docker.artifactory.viasat.com/messaging:<tag_name>`
 
 ## tl;dr
 * Use [rancher](https://console.aws.rancher.viasat.io/p/c-brd8d:p-zt82m/ns) to create a namespace `messaging` 
