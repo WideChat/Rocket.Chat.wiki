@@ -8,3 +8,4 @@
 **A quick comparison of the landing pages**
 ![Frame 105 (2)](https://user-images.githubusercontent.com/47213420/97011534-6a580b80-1564-11eb-9b39-221847a6839d.png)
 
+![Frame 128 (1)](https://user-images.githubusercontent.com/47213420/99689762-62c94b00-2aad-11eb-9c1f-0004a54a7161.png)
