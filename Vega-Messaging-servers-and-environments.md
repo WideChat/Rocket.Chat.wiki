@@ -6,6 +6,7 @@
 * `livechat.viasatconnect.com` - dev server managed by David Lassalle, used for livechat development work.
 * `dev.veranda.viasat.io` - our current server, used for development team communication, testing, etc...
 * `veranda.viasat.io` - another development server where we will be testing container integration and other things. (This might be a good testbed for the WEB PUSH integrations when we are ready to test with a real container)
+  - `viasatconnect.com` is currently pointing at this veranda.viasat.io instance.
 * `messaging.vega-dev.viasat.io` - a dev instance being used to test deployments and configurations in the new infrastructures being managed by the Vega core-infrastructure team. 
 * `messaging.vega-preprod.viasat.io` - this instance will be used as the original prod instance to support the chatbot/livechat/salesforce integration when it goes live in October 2020.
 * `messaging.vega-prod.viasat.io` - original instance in the vega-prod core-infrastructure. 
