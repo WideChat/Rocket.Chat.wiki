@@ -24,14 +24,9 @@
 * You can find this file in s3://environment-name-spinnaker-secrets (ex. vega-preprod-spinnaker-secrets) or the secrets in lastpass under the `Shared-Vega` directory.
 * Download the file to your local machine and run `kubectl apply -f mongodb_config_for_helm.yaml`
 
-### Persistent backup pod
-* After running the mongodb backup pipeline you must manually deploy a persistent backup pod with kubectl from your local machine. This pod cannot be managed by spinnaker because spinnaker appends a version string to the pod name, which makes it impossible for the skbn cronjob to know the pod name in advance. SKBN is used to transfer the mongodump to the s3 bucket. 
-* `kubectl apply -f backup_pv_pod.yaml`
-* Note: verify and edit if necessary, the namespace in the backup_pv_pod.yaml file before running the above command.   
-
 #### Backup job requirements
 * Backup cron jobs rely on an s3 bucket which, for the moment, will be manually created in the AWS console.
-* Bucket naming convention is "`infrastructure-name`-messaging-mongobackups"  (exs. vega-dev-messaging-mongobackups, vega-preprod-messaging-mongobackups)
+* Bucket naming convention is "`infrastructure-name`-messaging-mongobackups"  (exs. vega-dev-messaging-mongobackups, vega-preprod-messaging-mongobackups) NOTE: In prod we may have more than one deployment of a messaging server and the bucket name should include a differentiator.... ex: `vega-prod-chatbot-messaging-mongobackups`
 * The rancher-role in AWS IAM must include a policy which will allow access from the cluster to the bucket.
 * Manually create this policy and attach it to the rancher-role
 ```{
