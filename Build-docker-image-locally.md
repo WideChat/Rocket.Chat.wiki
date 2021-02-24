@@ -1,3 +1,8 @@
+Our CI builds and deploys docker images to our Elastic Container Registries in the veranda-dev and veranda-prod AWS environments everytime a PR is merged into the develop_pwa branch of this git repo. 
+
+Sometimes however, you may want to build an image from some other branch so that you can deploy and test it. You can do that by building the image locally and manually pushing it to the repo from where you make your deployments. 
+
+### "Inception" workaround for OSX
 When on a Mac, you have to build the Rocketchat server in a docker container because it builds proprietary dependencies from our repos, and they have to be built for linux to run properly in our kubernetes clusters hosted in AWS. You need to mount a shared directory with your laptop to this development docker container and use that as the build directory. Once the build is complete, you can build the target docker image from the shared directory on the laptop itself. 
 
 ### The docker image used as the linux development environment
