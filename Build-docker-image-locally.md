@@ -40,14 +40,14 @@ RUN set -ex \
  && git clone --depth 1 https://github.com/RocketChat/Rocket.Chat.git
 ```
 
-* run this command: docker build -t rocketchat:dev-image .
+* run this command: `docker build -t rocketchat:dev-image .`
 * start and enter the container from this image: 
 `docker run -v /tmp/rc_build:/tmp/rc_build -it rocketchat:dev-image /bin/bash`
 
 ### Working in the container
 * You should now be in the container
-* cd Rocket.Chat
-* git status
+* `cd Rocket.Chat`
+* `git status`
 * Now sync with whichever branch you want to build and run:
 `meteor npm install
 meteor build --server-only --directory /tmp/rc_build
