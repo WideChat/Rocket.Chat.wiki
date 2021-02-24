@@ -8,7 +8,7 @@ When on a Mac however, you have to build the Rocketchat server in a linux based 
 ### The docker image used as the linux development environment
 * First you have to build this image.  It will serve as your development environment where you will build the rocketchat server code.
 
-`FROM node:12.18.3
+```FROM node:12.18.3
 VOLUME /tmp/rc_build
 
 # ENV NODE_VERSION 12.18.3
@@ -37,7 +37,7 @@ RUN export PATH=$HOME/.local/bin:$PATH \
  && pip install awscli --upgrade --user
 
 RUN set -ex \
- && git clone --depth 1 https://github.com/RocketChat/Rocket.Chat.git`
+ && git clone --depth 1 https://github.com/RocketChat/Rocket.Chat.git```
 
 * run this command: docker build -t rocketchat:dev-image .
 * start and enter the container from this image: 
