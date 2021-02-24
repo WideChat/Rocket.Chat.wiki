@@ -48,16 +48,16 @@ RUN set -ex \
 * You should now be in the container
 * `cd Rocket.Chat`
 * `git status`
-* Now sync with whichever branch you want to build and run:
-`meteor npm install
-meteor build --server-only --directory /tmp/rc_build
-`
+* Sync with whichever branch you want to build
+* `meteor npm install`
+* `meteor build --server-only --directory /tmp/rc_build`
+
 ### Build your target image
 * Now exit the development container where you just built your server code.
-```cd /tmp/rc_build
-cp <path-to-your-local-WideChat/Rocket.Chat/.docker/Dockerfile /tmp/rc_build/Dockerfile
-docker build -t rocketchat:desired_tag
-```
+* `cd /tmp/rc_build`
+* `cp <path-to-your-local-WideChat/Rocket.Chat/.docker/Dockerfile /tmp/rc_build/Dockerfile`
+* `docker build -t rocketchat:desired_tag`
+
 * You now have a deployable Rocketchat docker image in your local docker host repo. You can tag and push it to whichever remote repo you are deploying from. 
 * NOTE: We use ECR for our veranda deployments and Artifactory for the vega-infrastructure deployments.
 * Add info on all that here??
