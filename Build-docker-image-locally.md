@@ -6,7 +6,7 @@ Sometimes however, you may want to build an image from some other branch so that
 When on a Mac however, you have to build the Rocketchat server in a linux based docker container because it builds proprietary dependencies from our repos, and they have to be built for linux to run properly in our kubernetes clusters. You need to mount a shared directory with your laptop to this development docker container, and use that as the build directory. Once the build is complete, you can build the target docker image from the shared directory on the laptop itself. 
 
 ### The docker image used as the linux development environment
-* First you have to build this image.  It will serve as your development environment where you will build the rocketchat server code.
+* First you have to build this image.  It will serve as your development environment where you will build the rocketchat server code. Create a file named **Dockerfile** with these contents:
 
 ```FROM node:12.18.3
 VOLUME /tmp/rc_build
