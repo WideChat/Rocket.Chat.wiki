@@ -1,4 +1,4 @@
-# Viasat Push Service - Rocket.Chat Changes
+## Viasat Push Service - Rocket.Chat Changes
 
 Viasat Push Service sends the notification received from web hosts as direct messages to the end user. These notifications are displayed as rich messages in the direct room, therefore several message behavioural and schema were done to accommodate this.
 
