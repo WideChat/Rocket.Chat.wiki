@@ -19,4 +19,4 @@ Besides the RocketChat repo itself, we have forked 6 other repos in support of t
 
 # Manual test plan
 Contact Chad.Goss@viasat.com for access to this document.
-- https://viasatinc-my.sharepoint.com/:x:/r/personal/chad_goss_viasat_com/_layouts/15/Doc.aspx?sourcedoc=%7B3F1D8316-E7AA-4D09-9BDE-8EADA78AF293%7D&file=RocketChat%20UATv1.xlsx&action=default&mobileredirect=true&cid=7ff3a3fe-5441-44f2-a172-ddbcfd3b3465
+- https://viasatinc-my.sharepoint.com/:x:/r/personal/chad_goss_viasat_com/_layouts/15/Doc.aspx?sourcedoc=%7B3F1D8316-E7AA-4D09-9BDE-8EADA78AF293%7D&file=RocketChat%20UATv1.xlsx&action=default&mobileredirect=true
