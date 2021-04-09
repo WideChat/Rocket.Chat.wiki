@@ -13,4 +13,8 @@ projectID, email, private key, environment=preprod (stored in LastPass)
 ## Salesforce App: 
 SF chat endpoint, deploymentID, orgId, buttonID (stored in LastPass)
 
+## Personal Access Token
+A personal access token is required for the chatbot fulfillment to retrieve the live chat transcript
+https://developer.rocket.chat/api/rest-api/personal-access-tokens
 
+generate and communicate to the chatbot team for fulfillment to use
