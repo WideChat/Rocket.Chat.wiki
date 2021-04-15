@@ -19,7 +19,7 @@ MONGO_BACKUP_BUCKETS = {PROD_ACCOUNT: 'ver-prod-universe-verandamongodumpbackup'
 - Use the kluster tool to find the backup file you want to use in S3.
 - Use the kluster tool to restore the db on your designated Rocketchat instance.
 - Manually ssh to the primary0 of your mongodb in the cluster using `kubectl exec -it` or through Rancher.
-- Manually clear all the contents in the mongodb collection named `rocketchat_apps`.
+- Use the mongo cli to login to the `rocketchat` db and manually clear all the contents in the mongodb collection named `rocketchat_apps`.
 - Reinstall the Rocketchat apps using the kluster tool.
 - Complete any manual configurations required when first setting up the apps used in our chatbot integration.
 
