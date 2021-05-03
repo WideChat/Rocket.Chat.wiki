@@ -18,7 +18,7 @@ This log point will trigger when no Live Agents are currently online on Salesfor
 
 **Screenshot of log point:**
 
-![All Agents Offline](https://user-images.githubusercontent.com/24320496/116487100-d49f8f00-a8ac-11eb-8e78-eb5e353ae0ce.png)
+![All Agents Offline](https://user-images.githubusercontent.com/24320496/116863462-f6d63b80-ac23-11eb-90a5-579baece1bfa.png)
 
 ### When app is not configured properly with Salesforce ([Link to PR](https://github.com/WideChat/Apps.Salesforce.LiveAgent/pull/25)).
 Salesforce configuration are the unique URLs/Tokens which is required to connect with Salesforce organization
