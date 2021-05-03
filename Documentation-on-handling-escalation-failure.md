@@ -18,7 +18,7 @@ This log point will trigger when no Live Agents are currently online on Salesfor
 
 **Screenshot of log point:**
 
-![All Agents Offline](https://user-images.githubusercontent.com/24320496/116863462-f6d63b80-ac23-11eb-90a5-579baece1bfa.png)
+![No LiveAgents Available](https://user-images.githubusercontent.com/24320496/116865145-af04e380-ac26-11eb-9004-32ff466c284a.png)
 
 ### When app is not configured properly with Salesforce ([Link to PR](https://github.com/WideChat/Apps.Salesforce.LiveAgent/pull/25)).
 Salesforce configuration are the unique URLs/Tokens which is required to connect with Salesforce organization
@@ -51,7 +51,7 @@ This log point will trigger when Salesforce configuration are not entered correc
 
 **Screenshot of log point:**
 
-![Incorrect Salesforce configuration](https://user-images.githubusercontent.com/24320496/116487158-f0a33080-a8ac-11eb-95a4-105894718be4.png)
+![Incorrect ButtonID](https://user-images.githubusercontent.com/24320496/116865227-db206480-ac26-11eb-9cc6-55b35522d6f4.png)
 
 ### When Salesforce bot user is offline/disabled ([Link to PR](https://github.com/WideChat/Apps.Dialogflow/pull/56)).
 Salesforce bot is a user with roles set as **bot** and **livechat-agent**, it is responsible to handling cases and transferring them to either different departments or Rocket.Chat Apps.
