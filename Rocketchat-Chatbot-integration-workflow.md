@@ -19,7 +19,7 @@ This document describes a normal workflow for deploying updates to the Rocketcha
 2. Upgrade rocketchat server instances in the VAP using one of the two methods described below.
    - Update using the same tag. This will be the case if you did not increment the tag when you pushed to artifactory, i.e. the version number.
        - In the Spinnaker-UI, select the `messaging` application and select `CLUSTERS` from the left pane to view what is deployed in your namespace. 
-       - Click on `deployment rocketchat-rocketchat` to open a tab on the right.
+       - Click on `deployment rocketchat-rocketchat` to open a tab on the right. NOTE: in prod the deployment name is `rocketchat-chatbot`.
        - In the tab click the `deployment actions` dropdown and select `Rolling Restart`
        - That's it. A new deployment/upgrade will commence and be ready usually within a few minutes.
     - Update to deploy a new tag. This will be the case if you incremented the build number by pushing a new tag to artifactory.
