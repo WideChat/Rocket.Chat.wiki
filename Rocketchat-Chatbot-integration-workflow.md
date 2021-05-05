@@ -14,10 +14,13 @@ This document describes a normal workflow for deploying updates to the Rocketcha
 ### Workflow
 #### Our docker images are built using github actions after every merge to the develop_pwa branch. 
 * Docker images are programatically pushed to the `widechat` ECR repos in both the `Veranda-dev` and `Veranda-prod` AWS accounts.
+* If you need to update the Rocketchat server follow steps 1 - 2
+* If you need to update Rocketchat settings follow step 3
+* If you need to update the RC Apps follow step 4
 1. Use the [Vega kluster tool](https://git.viasat.com/vega/kluster) on your local machine to pull -> tag -> and push these images to the viasat artifactory instances where we host images to be deployed in the VAP.
    - `./kluster pod -n vega-dev -cmd artifactory_push -tag latest-develop_pwa -ntag v3.14.0`
 2. Upgrade rocketchat server instances in the VAP using one of the two methods described below.
-   - Update using the same tag. This will be the case if you did not increment the tag when you pushed to artifactory, i.e. the version number.
+   - Update using the same tag. This will be the case if you did not increment the tag when you pushed to artifactory, i.e. the ve* rsion number.
        - In the Spinnaker-UI, select the `messaging` application and select `CLUSTERS` from the left pane to view what is deployed in your namespace. 
        - Click on `deployment rocketchat-rocketchat` to open a tab on the right. NOTE: in prod the deployment name is `rocketchat-chatbot`.
        - In the tab click the `deployment actions` dropdown and select `Rolling Restart`
