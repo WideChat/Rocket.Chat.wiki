@@ -1,5 +1,6 @@
 ### Overview
-This document describes a normal workflow for building and deploying new versions of Rocketchat into our production, preprod and dev environments. 
+This document describes a normal workflow for deploying updates to the Rocketchat versions running in our production, preprod and dev environments. Our servers are deployed in the vega core-infrastructures, also known as the Vega Application Platform (VAP).
+* Initial deployments and configurations are outside the scope of this document but are described [in this wiki](https://github.com/WideChat/Rocket.Chat/wiki/messaging-deployed-in-the-core-infrastructure)
 ### Prerequisites
 * the [Vega kluster tool](https://git.viasat.com/vega/kluster) needs to be installed and ready to use
     - NOTE: This tool was originally developed to deploy rocketchat servers in the Veranda AWS environments. We no longer host our dev, preprod, and production instances there, but instead on the vega-core infrastructures, also known as the Vega Application Platform (VAP). However, the tool has been extended to include functionality that we still need in VAP, such as: 
@@ -10,8 +11,7 @@ This document describes a normal workflow for building and deploying new version
 * Login permissions to Spinnaker instances so that you can scale down and back up the rocketchat deployments. 
     - NOTE: It is also possible to scale in and out using a `kubectl rollout restart` command, but you need access and authentication to work directly against our clusters in the VAP, and this is not the preferred method unless you are one of the core-infrastructure admins. 
 * You need an admin account on the Rocketchat instance you want to update.
-##### Our servers are deployed in the VAP (Vega Application Platform)
-* Initial deployments and configurations are outside the scope of this document but are described [in this wiki](https://github.com/WideChat/Rocket.Chat/wiki/messaging-deployed-in-the-core-infrastructure)
+
 ##### Our docker images are built using github actions after every merge to the develop_pwa branch. 
 * Docker images are pushed to the `widechat` ECR repos in both the `Veranda-dev` and `Veranda-prod` AWS accounts.
 * A developer uses the [Vega kluster tool](https://git.viasat.com/vega/kluster) on their local machine to pull -> tag -> and push these images to the viasat artifactory instances where we host images to be deployed in the vega core-infrastructures (VAP)
