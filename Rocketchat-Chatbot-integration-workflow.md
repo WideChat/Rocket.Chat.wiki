@@ -18,7 +18,7 @@ This document describes a normal workflow for deploying updates to the Rocketcha
    - `./kluster pod -n vega-dev -cmd artifactory_push -tag latest-develop_pwa -ntag v3.14.0`
 2. Upgrade rocketchat server instances in the VAP.
    - Update using the same tag. This will be the case if you did not increment the tag when you pushed to artifactory, i.e. the version number.
-       - In the Spinnaker-UI/messaging/CLUSTERS, click on `deployment rocketchat-rocketchat` to open a tab on the right.
+       - In the Spinnaker-UI select the messaging application and view `CLUSTERS` from the left pane. Click on `deployment rocketchat-rocketchat` to open a tab on the right.
        - In the tab click the `deployment actions` dropdown and select `Rolling Restart`
        - That's it. A new deployment/upgrade will commence and be ready usually within a few minutes. 
 ##### The rocketchat settings needed in our deployments are versioned and deployed using the [Vega kluster tool](https://git.viasat.com/vega/kluster)
