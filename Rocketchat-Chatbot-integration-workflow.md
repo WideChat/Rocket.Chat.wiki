@@ -7,8 +7,8 @@ This document describes a normal workflow for building and deploying new version
         - deploying and updating rocketchat apps (DialogFlow and Salesforce Apps used by Chatbot)
         - pulling/pushing docker images from ECR to viasat artifactory instances from where we can deploy into the VAP
 * Authentication through the `alohomora` tool for permissions to reach the ECR instances in the Veranda AWS accounts (see Eric Rosenthal for permissions).
-* Permissions to login to Spinnaker instances so that you can scale down and back up the rocketchat deployments. 
-    - NOTE: It is also possible to scale in and out using `kubectl` but you need access and authentication to our clusters in the VAP and this is not the preferred method unless you are one of the core-infrastructure admins. 
+* Login permissions to Spinnaker instances so that you can scale down and back up the rocketchat deployments. 
+    - NOTE: It is also possible to scale in and out using a `kubectl rollout restart` command, but you need access and authentication to work directly against our clusters in the VAP, and this is not the preferred method unless you are one of the core-infrastructure admins. 
 * You need an admin account on the Rocketchat instance you want to update.
 ##### Our servers are deployed in the VAP (Vega Application Platform)
 * Initial deployments and configurations are outside the scope of this document but are described [in this wiki](https://github.com/WideChat/Rocket.Chat/wiki/messaging-deployed-in-the-core-infrastructure)
