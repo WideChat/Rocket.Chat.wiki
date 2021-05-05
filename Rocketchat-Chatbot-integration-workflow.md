@@ -18,9 +18,15 @@ This document describes a normal workflow for deploying updates to the Rocketcha
    - `./kluster pod -n vega-dev -cmd artifactory_push -tag latest-develop_pwa -ntag v3.14.0`
 2. Upgrade rocketchat server instances in the VAP.
    - Update using the same tag. This will be the case if you did not increment the tag when you pushed to artifactory, i.e. the version number.
-       - In the Spinnaker-UI select the messaging application and view `CLUSTERS` from the left pane. Click on `deployment rocketchat-rocketchat` to open a tab on the right.
+       - In the Spinnaker-UI, select the `messaging` application and select `CLUSTERS` from the left pane to view what is deployed in your namespace. 
+       - Click on `deployment rocketchat-rocketchat` to open a tab on the right.
        - In the tab click the `deployment actions` dropdown and select `Rolling Restart`
-       - That's it. A new deployment/upgrade will commence and be ready usually within a few minutes. 
+       - That's it. A new deployment/upgrade will commence and be ready usually within a few minutes.
+    - Update to deploy a new tag. This will be the case if you incremented the build number by pushing a new tag to artifactory.
+       - In the Spinnaker-UI, select the `messaging` application and select `PIPELINES` from the left pane to view the deployment pipeline.
+       - You will be re-running the `messsaging_deploy` pipeline by clicking on the `Rerun pipeline with same parameters` button.  It is a little re-run icon to the left of the trash can icon.
+       - In the GUI that appears, use the `Tag` dropdown to select the new tag you want to deploy. NOTE: after pushing to artifactory it can take up to 5 minutes or so for the new tag to be available in the drop down. 
+       - Click the `run` button on the bottom right and a new deployment will commence. 
 ##### The rocketchat settings needed in our deployments are versioned and deployed using the [Vega kluster tool](https://git.viasat.com/vega/kluster)
 * Instructions and examples here.
 ##### The rocketchat apps needed to support the chatbot integration are updated and deployed using the [Vega kluster tool](https://git.viasat.com/vega/kluster)
