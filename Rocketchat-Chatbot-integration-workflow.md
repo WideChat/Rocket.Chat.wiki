@@ -2,7 +2,10 @@
 This document describes a normal workflow for building and deploying new versions of Rocketchat into our production, preprod and dev environments. 
 ### Prerequisites
 * the [Vega kluster tool](https://git.viasat.com/vega/kluster) needs to be installed and ready to use
-    - NOTE: This tool was originally developed to deploy rocketchat servers in the Veranda AWS environments. We no longer host our dev, preprod, and production instances there, but instead on the vega-core infrastructures, also known as the Vega Application Platform (VAP). However, the tool has been extended to include functionality that we still need in VAP, such as: `versioning and configuring rocketchat server settings`, `deploying and updating rocketchat apps (DialogFlow and Salesforce Apps used by Chatbot)`, and `pulling/pushing docker images from ECR to viasat artifactory instances from where we can deploy into the VAP`.
+    - NOTE: This tool was originally developed to deploy rocketchat servers in the Veranda AWS environments. We no longer host our dev, preprod, and production instances there, but instead on the vega-core infrastructures, also known as the Vega Application Platform (VAP). However, the tool has been extended to include functionality that we still need in VAP, such as: 
+        - versioning and configuring rocketchat server settings 
+        - deploying and updating rocketchat apps (DialogFlow and Salesforce Apps used by Chatbot)
+        - pulling/pushing docker images from ECR to viasat artifactory instances from where we can deploy into the VAP
 * Authentication through the `alohomora` tool for permissions to reach the ECR instances in the Veranda AWS accounts (see Eric Rosenthal for permissions).
 * Permissions to login to Spinnaker instances so that you can scale down and back up the rocketchat deployments. 
     - NOTE: It is also possible to scale in and out using `kubectl` but you need access and authentication to our clusters in the VAP and this is not the preferred method unless you are one of the core-infrastructure admins. 
