@@ -8,7 +8,7 @@ This document describes a normal workflow for deploying updates to the Rocketcha
         - deploying and updating rocketchat apps (DialogFlow and Salesforce Apps used by Chatbot)
         - pulling/pushing docker images from ECR to viasat artifactory instances from where we can deploy into the VAP
 * When running the `kluster` tool you will be asked to authenticate using `alohomora`, for permissions to reach the ECR instances in the Veranda AWS accounts (see Eric Rosenthal for permissions). The README in the kluster repo includes instructions for setting up alohomora on your local machine. 
-* You will need login permissions to Spinnaker instances so that you can scale down and back up the rocketchat deployments. See the core-infrastructure team for permissions if needed.
+* You will need login permissions to Spinnaker instances so that you can either scale down and back up the rocketchat deployments (if you are re-deploying the same tag), or to re-run the pipeline to deploy a new tag. See the core-infrastructure team for permissions if needed.
     - NOTE: It is also possible to scale in and out using a `kubectl rollout restart` command, but you need access and authentication to work directly against our clusters in the VAP, and this is not the preferred method unless you are one of the core-infrastructure admins. 
 * You need an admin account on the Rocketchat instance you want to update.
 
