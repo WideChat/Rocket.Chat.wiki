@@ -3,7 +3,7 @@ This document describes a normal workflow for deploying updates to the Rocketcha
 * Initial deployments and configurations are outside the scope of this document but are described [in this wiki](https://github.com/WideChat/Rocket.Chat/wiki/messaging-deployed-in-the-core-infrastructure)
 ### Prerequisites
 * The [Vega kluster tool](https://git.viasat.com/vega/kluster) needs to be installed and ready to use
-    - NOTE: This tool was originally developed to deploy rocketchat servers in the Veranda AWS environments. We no longer host our dev, preprod, and production instances there, but instead on the vega-core infrastructures, also known as the Vega Application Platform (VAP). However, the tool has been extended to include functionality that we still need in VAP, such as: 
+    - NOTE: This tool was originally developed to deploy rocketchat servers in the Veranda AWS environments. We no longer host our dev, preprod, and production instances there, but instead on the VAP. However, the tool has been extended to include functionality that we still use, such as: 
         - versioning and configuring rocketchat server settings 
         - deploying and updating rocketchat apps (DialogFlow and Salesforce Apps used by Chatbot)
         - pulling/pushing docker images from ECR to viasat artifactory instances from where we can deploy into the VAP
