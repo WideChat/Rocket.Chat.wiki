@@ -14,7 +14,7 @@ This document describes a normal workflow for deploying updates to the Rocketcha
 ### Workflow
 #### Our docker images are built using github actions after every merge to the develop_pwa branch. 
 * Docker images are pushed to the `widechat` ECR repos in both the `Veranda-dev` and `Veranda-prod` AWS accounts.
-* A developer uses the [Vega kluster tool](https://git.viasat.com/vega/kluster) on their local machine to pull -> tag -> and push these images to the viasat artifactory instances where we host images to be deployed in the vega core-infrastructures (VAP)
+* A developer uses the [Vega kluster tool](https://git.viasat.com/vega/kluster) on their local machine to pull -> tag -> and push these images to the viasat artifactory instances where we host images to be deployed in the VAP.
 * You can then deploy/upgrade rocketchat server instances in the VAP using one of two methods.
     - If you are deploying the same tag, because you have updated the image without changing the tag, you will either use the `kubectl rollout restart deployment...` command directly against the cluster, or you can scale your service down to 0 and back up to 2 from within the Rancher UI.
     - If you are deploying a new tag, you can rerun the `messaging` pipeline in spinnaker and configure it to deploy your new tag. 
