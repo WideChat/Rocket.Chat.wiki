@@ -21,7 +21,7 @@ This document describes a normal workflow for deploying updates to the Rocketcha
         - deploying and updating rocketchat apps (DialogFlow and Salesforce Apps used by Chatbot)
         - pulling/pushing docker images from ECR to viasat artifactory instances from where we can deploy into the VAP
 * When running the `kluster` tool you will be asked to authenticate using `alohomora`, for permissions to reach the ECR instances in the Veranda AWS accounts (see Eric Rosenthal for permissions). The README in the kluster repo includes instructions for setting up alohomora on your local machine. 
-* You will need login permissions to Spinnaker instances so that you can either scale down and back up the rocketchat deployments (if you are re-deploying the same tag), or to re-run the pipeline to deploy a new tag. See the core-infrastructure team for permissions if needed.
+* You will need login permissions to Spinnaker instances so that you can deploy the new version. See the core-infrastructure team for permissions if needed.
     - NOTE: It is also possible to scale in and out using a `kubectl rollout restart` command, but you need access and authentication to work directly against our clusters in the VAP, and this is not the preferred method unless you are one of the core-infrastructure admins. 
 * You need an admin account on the Rocketchat instance you want to update.
 ### Workflow
@@ -33,7 +33,7 @@ This document describes a normal workflow for deploying updates to the Rocketcha
 1. Use the [Vega kluster tool](https://git.viasat.com/vega/kluster) on your local machine to pull -> tag -> and push these images to the viasat artifactory instances where we host images to be deployed in the VAP.
    - `./kluster pod -n vega-dev -cmd artifactory_push -tag latest-develop_pwa -ntag v3.14.0`
 2. Upgrade rocketchat server instances in the VAP using one of the two methods described below.
-   - Update using the same tag. This will be the case if you did not increment the tag when you pushed to artifactory, i.e. the ve* rsion number.
+   - Update using the same tag. This will be the case if you did not increment the tag when you pushed to artifactory, i.e. the version number.
        - In the Spinnaker-UI, select the `messaging` application and select `CLUSTERS` from the left pane to view what is deployed in your namespace. 
        - Click on `deployment rocketchat-rocketchat` to open a tab on the right. NOTE: in prod the deployment name is `rocketchat-chatbot`.
        - In the tab click the `deployment actions` dropdown and select `Rolling Restart`
