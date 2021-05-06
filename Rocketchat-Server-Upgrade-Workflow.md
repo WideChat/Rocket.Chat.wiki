@@ -25,8 +25,8 @@ This document describes a normal workflow for deploying updates to the Rocketcha
     - NOTE: It is also possible to scale in and out using a `kubectl rollout restart` command, but you need access and authentication to work directly against our clusters in the VAP, and this is not the preferred method unless you are one of the core-infrastructure admins. 
 * You need an admin account on the Rocketchat instance you want to update.
 ### Workflow
-#### Our docker images are built using github actions after every merge to the develop_pwa branch. 
-* Docker images are programatically pushed to the `widechat` ECR repos in both the `Veranda-dev` and `Veranda-prod` AWS accounts.
+#### Our docker images are built using github actions after every merge to the develop_pwa branch.
+* Docker images are programatically pushed to the `widechat` ECR repos with the tag `latest-develop_pwa`, in both the `Veranda-dev` and `Veranda-prod` AWS accounts.
 * If you need to update the Rocketchat server follow steps 1 - 2
 * If you need to update Rocketchat settings follow step 3
 * If you need to update the RC Apps follow step 4
