@@ -1,6 +1,19 @@
 ### Overview
 This document describes a normal workflow for deploying updates to the Rocketchat versions running in our production, preprod and dev environments. Our servers are deployed in the vega core-infrastructures, also known as the Vega Application Platform (VAP).
+* We host three instances of RC server, one in each of the VAP environments. When running commands with the `kluster` tool you will reference which env to run against.
+```
+'vega-dev': 'messaging.vega-dev.viasat.io'
+'vega-preprod': 'messaging.vega-preprod.viasat.io'
+'vega-prod': 'chatbot.vega.viasat.com'
+```
+* There are also three instances of Spinnaker where you can view, re-run pipelines and run a rollout restart.
+```
+'vega-dev': 'deck.marina.viasat.io'
+'vega-preprod': 'deck-preprod.marina.viasat.io'
+'vega-prod': 'deck-prod.marina.viasat.io'
+```
 * Initial deployments and configurations are outside the scope of this document but are described [in this wiki](https://github.com/WideChat/Rocket.Chat/wiki/messaging-deployed-in-the-core-infrastructure)
+
 ### Prerequisites
 * The [Vega kluster tool](https://git.viasat.com/vega/kluster) needs to be installed and ready to use
     - NOTE: This tool was originally developed to deploy rocketchat servers in the Veranda AWS environments. We no longer host our dev, preprod, and production instances there, but instead on the VAP. However, the tool has been extended to include functionality that we still use, such as: 
@@ -29,10 +42,11 @@ This document describes a normal workflow for deploying updates to the Rocketcha
        - In the Spinnaker-UI, select the `messaging` application and select `PIPELINES` from the left pane to view the deployment pipeline.
        - You will be re-running the `messsaging_deploy` pipeline by clicking on the `Rerun pipeline with same parameters` button.  It is a little re-run icon to the left of the trash can icon.
        - In the GUI that appears, use the `Tag` dropdown to select the new tag you want to deploy. NOTE: after pushing to artifactory it can take up to 5 minutes or so for the new tag to be available in the drop down. 
-       - Click the `run` button on the bottom right and a new deployment will commence. 
-##### The rocketchat settings needed in our deployments are versioned and deployed using the [Vega kluster tool](https://git.viasat.com/vega/kluster)
-* Instructions and examples here.
-##### The rocketchat apps needed to support the chatbot integration are updated and deployed using the [Vega kluster tool](https://git.viasat.com/vega/kluster)
-* Instructions and examples here.
-##### You now need to confirm in the rocketchat UI that the newly updated Apps are enabled and restart the server to guarantee all new changes take. 
-* Instructions and examples here.
+       - Click the `run` button on the bottom right and a new deployment will commence.
+3. Run the version controller to apply our Rocketchat settings.
+    - `cd kluster/projects/veranda`
+    - `./kluster mongodb -name vega-preprod -namespace messaging --settings -u <rocketchat-username> -p <password> -2fa <2fa-code>`
+4. Upgrade or deploy the Rocketchat Apps used in the Chatbot/Salesforce integration.
+    - `./kluster mongodb -name vega-preprod -namespace messaging --rc_apps -u <rocketchat-username> -p <password> -2fa <2fa-code>`
+    - Confirm in the rocketchat `UI/Administration/Apps` that the newly updated Apps are enabled; if not enable them. 
+    - Restart the server to guarantee all new changes take. The restart button is in the rocketchat `UI/general/restart-server`
