@@ -14,7 +14,7 @@ projectID, email, private key, environment=preprod (stored in LastPass)
 SF chat endpoint, deploymentID, orgId, buttonID (stored in LastPass)
 
 ### Personal Access Token
-- I believe we are using the 'viasat.notification.service' user for auth when retrieving chat transcript.
+- I believe we are using the `viasat.notification.service` user for auth when retrieving chat transcript.
 A personal access token is required for the chatbot fulfillment to retrieve the live chat transcript
 https://developer.rocket.chat/api/rest-api/personal-access-tokens
 
