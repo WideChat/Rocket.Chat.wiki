@@ -10,7 +10,6 @@
 * `kubectl create secret tls messaging-tls --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace messaging`
 * Run the pipeline in spinnaker `messaging_deploy`
 * Run the pipeline in spinnaker `mongo_backup_deploy`
-* `kubectl apply -f backup_pv_pod.yaml`
 * Attach the backup IAM policy to the rancher role as described below under `Backup job requirements`
 
 ### Pipelines
