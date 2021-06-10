@@ -74,7 +74,7 @@
      - Turn of the **Show Pre-registration Form** Switch
   2. Routing Settings
      - Goto `⚙️ Administration -> Settings -> Omnichannel -> Routing`
-     - Turn of the **Assign new conversations to bot agent** Switch
+     - Turn on the **Assign new conversations to bot agent** Switch
      - In the **Assign new conversations to department**, provide Dialogflow department name created before.
 
 ## Deploy Rocket.Chat Apps
