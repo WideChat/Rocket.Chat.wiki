@@ -50,8 +50,9 @@
 ## Configure Omnichannel
 
 ### Setup **Dialogflow** and **Salesforce** agents in omnichannel.
-  1. Goto `🎧 Omnichannel -> Agents`
-  2. From the **Username** dropdown add your bots you've created during Rocket.Chat configuration
+  1. Goto `⚙️ Administration -> Settings -> Omnichannel` and enable Omnichannel by turning on the switch.
+  2. Goto `🎧 Omnichannel -> Agents`
+  3. From the **Username** dropdown add your bots you've created during Rocket.Chat configuration
      - Dialogflow bot
      - Salesforce bot
   
