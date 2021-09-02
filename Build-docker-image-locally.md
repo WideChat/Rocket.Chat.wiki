@@ -8,7 +8,8 @@ When on a Mac however, you have to build the Rocketchat server in a linux based 
 ### The docker image used as the linux development environment
 * First you have to build this image.  It will serve as your development environment where you will build the rocketchat server code. Create a file named **Dockerfile** with these contents:
 
-```FROM node:12.18.3
+```
+FROM node:12.18.3
 VOLUME /tmp/rc_build
 
 # ENV NODE_VERSION 12.18.3
