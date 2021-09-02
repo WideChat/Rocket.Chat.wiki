@@ -39,6 +39,9 @@ RUN export PATH=$HOME/.local/bin:$PATH \
 
 RUN set -ex \
  && git clone --depth 1 https://github.com/WideChat/Rocket.Chat.git
+#  && cd Rocket.Chat \
+#  && meteor --version \
+#  && meteor npm i
 ```
 
 * run this command: `docker build -t rocketchat:dev-image .`
