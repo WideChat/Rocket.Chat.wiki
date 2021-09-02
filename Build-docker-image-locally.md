@@ -38,7 +38,7 @@ RUN export PATH=$HOME/.local/bin:$PATH \
  && pip install awscli --upgrade --user
 
 RUN set -ex \
- && git clone --depth 1 https://github.com/RocketChat/Rocket.Chat.git
+ && git clone --depth 1 https://github.com/WideChat/Rocket.Chat.git
 ```
 
 * run this command: `docker build -t rocketchat:dev-image .`
