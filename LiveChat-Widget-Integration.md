@@ -1,9 +1,10 @@
-Installation Script
+# Installation Script
 
 https://docs.rocket.chat/guides/omnichannel/livechat-widget-installation
 
 This script loads livechat widget in web page
 
+```
 <!-- Start of Rocket.Chat Livechat Script -->
 	<script type="text/javascript">
 	(function(w, d, s, u) {
@@ -13,9 +14,9 @@ This script loads livechat widget in web page
 		h.parentNode.insertBefore(j, h);
 	})(window, document, 'script', 'http://localhost:3000/livechat');
 	</script>
+```
 
-
-Livechat Widget API
+# Livechat Widget API
 
 Livechat Widget API is used for initializing widget with configuration(theme, customFields, department, visitor name/email etc) and for registering callbacks for some events like onChatStarted, onChatEnded, onChatMinimized, onChatMaximized, etc.
 
@@ -23,10 +24,11 @@ This Widget API is used inside Installation script as described in
 https://developer.rocket.chat/reference/api/livechat-api
 
 
-Integrate Widget in Web
+# Integrate Widget in Web
 
 To integrate widget in web, just need to add installation script in the html file.
 
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -49,12 +51,13 @@ To integrate widget in web, just need to add installation script in the html fil
 
 </body>
 </html>
+```
 
-
-Integrate Widget in Mobile
+# Integrate Widget in Mobile
 
 To integrate widget in mobile, need to inject installation javascript in the web web view. 
 
+```
 import React, { useContext, createContext, useEffect, useState } from 'react';
 import { Platform } from 'react-native';
 import { useQuery } from '@apollo/client';
@@ -303,3 +306,4 @@ export const RocketChatProvider = ({ children }: { children: React.ReactNode }):
 };
 
 export const useRocketChatContext = () => useContext(Context);
+```
