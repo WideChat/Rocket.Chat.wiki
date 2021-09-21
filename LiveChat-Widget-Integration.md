@@ -52,6 +52,49 @@ To integrate widget in web, just need to add installation script in the html fil
 </body>
 </html>
 ```
+**We can use LiveChat Widget API in the script as below inside `RocketChat()` function. API documentation: https://developer.rocket.chat/reference/api/livechat-api**
+
+## For testing,
+1) Create an HTML file with the below code. Modify server info i.e. `http://localhost:3000/livechat`. (Or directly get this from Omnichannel Installation Section)
+2) Open the HTML file in the web browser. It should load Livechat Widget on the web page.
+3) If there is a CORS issue, we need to deploy this HTML file on the same domain. In the code add this file in `public` folder in the server repo. i.e.  `Rocket.Chat/public/livechat.html`. And it should be accessible using `https://<server>/livechat.html`
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+
+<h1>This is a Heading</h1>
+<p>This is a paragraph.</p>
+
+<!-- Start of Rocket.Chat Livechat Script -->
+<script type="text/javascript">
+	(function (w, d, s, u) {
+		w.RocketChat = function (c) { w.RocketChat._.push(c) }; w.RocketChat._ = []; w.RocketChat.url = u;
+		var h = d.getElementsByTagName(s)[0], j = d.createElement(s);
+		j.async = true; j.src = 'http://localhost:3000/livechat/rocketchat-livechat.min.js?_=201903270000';
+		h.parentNode.insertBefore(j, h);
+	})(window, document, 'script', 'http://localhost:3000/livechat');
+
+	RocketChat(function () {
+		const appName = "MyViasat";
+		const token = "MyViasatToken";
+
+		this.setCustomField('appName', appName);
+		this.setCustomField('token', token);
+
+		this.onChatStarted(() => {
+			console.log("onChatStarted fn")
+		});
+	});
+ </script>
+
+</body>
+</html>
+```
 
 # Integrate Widget in Mobile
 
