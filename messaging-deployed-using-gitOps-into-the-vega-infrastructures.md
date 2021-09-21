@@ -12,12 +12,12 @@
 * networkpolicies
 * serviceMonitors
 
-* Preposition secrets
+#### Preposition secrets
     - mongodb-secret.yaml (needs editing)
     - rocketchat-rocketchat-secret.yaml (needs editing)
     - tls secret
 
-* values.yaml
+#### values.yaml
     - nameOverride
     - hostname
     - tls secret name
@@ -25,11 +25,11 @@
     - repository
     - namespaceOverride
 
-* mongo_backup_all_manifests.yaml
+#### mongo_backup_all_manifests.yaml
     - namespace (everywhere)
     - args for correct bucket and namespace
 
-* custom_resources-def.yaml
+#### custom_resources-def.yaml
     - namespace (everywhere)
     - matchLabels (instance and name)
     - labels.app
