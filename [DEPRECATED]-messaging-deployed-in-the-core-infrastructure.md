@@ -1,4 +1,4 @@
-# DEPRECATED in favor o https://github.com/WideChat/Rocket.Chat/wiki/messaging-deployed-using-gitOps-into-the-vega-infrastructures
+## DEPRECATED in favor of https://github.com/WideChat/Rocket.Chat/wiki/messaging-deployed-using-gitOps-into-the-vega-infrastructures
 
 ## Spinnaker
 * The messaging app can be deployed in the core-infrastructure through spinnaker.
