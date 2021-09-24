@@ -1,5 +1,6 @@
 ### TODO
 Talk about secrets.
+tl;dr
 
 ### Vega GitOps Overview
 * Rocketchat instances in support of Chatbot and Engineering Chat (more use-cases coming) are deployed into the VAP infrastructures using a GitOps model which leverages the ArgoCD tool.
