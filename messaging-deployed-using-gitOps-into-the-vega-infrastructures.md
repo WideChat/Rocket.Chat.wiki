@@ -1,3 +1,6 @@
+### TODO
+Talk about secrets.
+
 ### Vega GitOps Overview
 * Rocketchat instances in support of Chatbot and Engineering Chat (more use-cases coming) are deployed into the VAP infrastructures using a GitOps model which leverages the ArgoCD tool.
     - [VAP documentation](https://wiki.viasat.com/display/VEGA/Core+Infrastructure)
@@ -25,47 +28,38 @@
 ### Updating a Deployment
 * Updating an app is done by making a PR to the vap-infrastructure repo with the new tag to be deployed.
     - The rocketchat tag to be deployed is configured in the `image` block in the [values.yaml](https://git.viasat.com/vega/vap-infrastructure/blob/master/aws-use1-vega-preprod/vega/ba-messaging/values.yaml) file.
-    - After committing to git, go to [ArgoCd](https://argocd.viarise.viasat.io/applications), search for your application, and quickly Argo will notice the diff and show `Out of Sync`, at which point hitting the `Sync` button will deploy the new version to the cluster. 
+    - After committing to git, go to [ArgoCd](https://argocd.viarise.viasat.io/applications), search for your application, and quickly Argo will notice the diff and show `Out of Sync`, at which point hitting the `Sync` button will deploy the new version to the cluster. NOTE: Argo can be configured to auto Sync, and likely we will eventually use that to support a fully automated CI/CD.
+
+### Creating New Deployments From Scratch
+* We can standup new deployments (a dedicated instance in the EU region for example) easily.
+    - Copy one of our helm tenant config files found [here](https://git.viasat.com/vega/vap-infrastructure/tree/master/helm-tenant-configs/templates/vega/apps) and rename it appropriately using the template `<cluster>-<unique-app-name>`
+     - Copy one of our directories from an existing deployment, give it a unique name and place it under the cluster folder where you want the instance to be deployed. [Example Directory Here](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/vega/ba-messaging)
 
 
+#### Edit the Files
+Edit the `namespace` attribute in every file to match the new namespace. 
+##### `<cluster>-<unique-app-name>.yaml`
+    - `metadata.name`
+    - `spec.destination.namespace`
+    - `spec.source.path`
 
- 
-  
+##### `mongo_backup_all_manifests.yaml` 
+    - Edit the `args` blocks to reflect the correct namespace and s3 bucket where the backup should reside.
 
+##### `values.yaml`
+    - `nameOverride`
+    - `image.repository`
+    - `image.tag`
+    - `mongodb.global.namespaceOverride` 
+    - `ingress.tls.secretName`
+    - `ingress.tls.hosts`
+    - `host`
 
+##### custom_resources-def.yaml
+    - `spec.selector.matchLabels.instance`
+    - `spec.selector.matchLabels.name`
 
-
-
-#### Cleaning up and reusing the namespace
-* deployments
-* statefulsets
-* configmaps
-* secrets
-* roles
-* rolebindings
-* tls secret
-* cronjobs
-* networkpolicies
-* serviceMonitors
-
-#### Preposition secrets
+##### Preposition secrets
     - mongodb-secret.yaml (needs editing)
     - rocketchat-rocketchat-secret.yaml (needs editing)
     - tls secret
-
-#### values.yaml
-    - nameOverride
-    - hostname
-    - tls secret name
-    - resource limits (Prod only)
-    - repository
-    - namespaceOverride
-
-#### mongo_backup_all_manifests.yaml
-    - namespace (everywhere)
-    - args for correct bucket and namespace
-
-#### custom_resources-def.yaml
-    - namespace (everywhere)
-    - matchLabels (instance and name)
-    - labels.app
