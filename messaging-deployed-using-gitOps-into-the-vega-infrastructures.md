@@ -36,8 +36,9 @@ Talk about secrets.
      - Copy one of our directories from an existing deployment, give it a unique name and place it under the cluster folder where you want the instance to be deployed. [Example Directory Here](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/vega/ba-messaging)
 
 
-#### Edit the Files
+#### Edit specific parameters in the Files
 Edit the `namespace` attribute in every file to match the new namespace. 
+
 ##### `<cluster>-<unique-app-name>.yaml`
     - `metadata.name`
     - `spec.destination.namespace`
