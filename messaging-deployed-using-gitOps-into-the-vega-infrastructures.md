@@ -17,12 +17,17 @@
         - This yaml file describes our application, gives it a name and a namespace; it tells Argo which cluster to deploy into and where to look for the application configuration files.
         - We create and push this file just once when we are first setting up our application with Argo.
     - The application configuration files are maintained by us and found [here](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/vega/ba-messaging)
+        - values.yaml - Used to configure the rocketchat deployment with this [Rocketchat Helm Chart](https://git.viasat.com/vega/rocketchat-helm-v3/tree/master/rocketchat). This chart is officially supported and recommended by the upstream Rocket.Chat team. It creates a Rocketchat `deployment` and Mongodb `statefulset` into kubernetes.
+        - mongo_backup_all_manifests.yaml - Describes our mongodb backups using kubernetes `cronjobs`.
+        - custom_resource_defs.yaml - Describes our network policies (most of which are standardized by VAP) and configures a `servicemonitor` to allow for prometheus scraping.
+        - kustomization.yaml - Describes all of the config files we want to include in our deployment. It gives Argo the complete list of resources to be rendered in the cluster. 
+
+### Updating a Deployment
+* Updating an app is done by making a PR to the vap-infrastructure repo with the new tag to be deployed.
+    - The rocketchat tag to be deployed is configured in the `image` block in the [values.yaml](https://git.viasat.com/vega/vap-infrastructure/blob/master/aws-use1-vega-preprod/vega/ba-messaging/values.yaml) file.
+    - After committing to git, go to [ArgoCd](https://argocd.viarise.viasat.io/applications), search for your application, and quickly Argo will notice the diff and show `Out of Sync`, at which point hitting the `Sync` button will deploy the new version to the cluster. 
 
 
-
-
-#### Updating an app
-* Updating an app is done by making a PR to the vap-infrastructure repo with a new tag that we want to be deployed.
 
  
   
