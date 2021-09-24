@@ -1,3 +1,5 @@
+# DEPRECATED in favor o https://github.com/WideChat/Rocket.Chat/wiki/messaging-deployed-using-gitOps-into-the-vega-infrastructures
+
 ## Spinnaker
 * The messaging app can be deployed in the core-infrastructure through spinnaker.
 * The pipeline configurations can be found [here](https://git.viasat.com/vega/messaging/tree/master/pipelines)
