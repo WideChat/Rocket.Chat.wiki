@@ -38,9 +38,9 @@ tl;dr
 
 
 #### Edit specific parameters in the Files
-**Edit the `namespace` attribute in every file to match the new namespace. **
+**Edit the namespace attribute in every file to match the new namespace.**
 
-##### <cluster>-<unique-app-name>.yaml
+##### "<cluster>-<unique-app-name>.yaml"
     - `metadata.name`
     - `spec.destination.namespace`
     - `spec.source.path`
