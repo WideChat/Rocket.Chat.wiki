@@ -38,17 +38,17 @@ tl;dr
 
 
 #### Edit specific parameters in the Files
-Edit the `namespace` attribute in every file to match the new namespace. 
+**Edit the `namespace` attribute in every file to match the new namespace. **
 
-##### `<cluster>-<unique-app-name>.yaml`
+##### <cluster>-<unique-app-name>.yaml
     - `metadata.name`
     - `spec.destination.namespace`
     - `spec.source.path`
 
-##### `mongo_backup_all_manifests.yaml` 
+##### mongo_backup_all_manifests.yaml
     - Edit the `args` blocks to reflect the correct namespace and s3 bucket where the backup should reside.
 
-##### `values.yaml`
+##### values.yaml
     - `nameOverride`
     - `image.repository`
     - `image.tag`
