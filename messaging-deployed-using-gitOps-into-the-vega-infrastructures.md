@@ -13,6 +13,13 @@ tl;dr
     - Rocketchat app metrics can be viewed in Viarise in the dashboard named `Rocket.Chat Metrics`. This dashboard includes app metrics like REST API times, rooms, chats, callbacks, meteor facts, etc... also used for debugging and health monitoring.
 
 ### Deployment Overview
+#### Prerequisites
+##### Namespace
+* A namespace needs to be created in the target cluster.
+* Make a PR against the vap-infrastructure repo which defines a new namespace. For example in the preprod environment [HERE](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/veganauts/namespaces)
+##### Secrets
+* Rocketchat secrets need to be deployed manually and in advance, into the target cluster. There are two kubernetes secrets found in lastpass named `RC-gitOps deployment secrets`
+#### Deployment
 * Deploying into the VAP using the GitOps model requires making PRs to the [vap-infrastructure repo](https://git.viasat.com/vega/vap-infrastructure)
     - The contents of the git repo will represent exactly what we are deploying to the cluster. 
     - The ArgoCD tool monitors the git repo, looks for diffs between what is described in the repo and what is currently deployed in the cluster, and it offers the option to `Sync` the two.  We can also configure Argo to `AutoSync` whenever it detects a diff.
