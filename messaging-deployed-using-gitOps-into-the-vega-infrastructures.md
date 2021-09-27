@@ -40,7 +40,7 @@ tl;dr
 #### Edit specific parameters in the Files
 **Edit the namespace attribute in every file to match the new namespace.**
 
-##### "<cluster>-<unique-app-name>.yaml"
+##### prod-ba-messaging.yaml
     - `metadata.name`
     - `spec.destination.namespace`
     - `spec.source.path`
