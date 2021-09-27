@@ -1,6 +1,9 @@
-### TODO
-Talk about secrets.
-tl;dr
+### tl;dr
+* Create a namespace in the target cluster by making a PR to the vap-infrastructure git repo.
+* Preposition/deploy two rocketchat k8s secrets into the target namespace, found in lastpass.
+* Make a PR against the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure) which describes your application to be deployed. Place the configuration files in the correct directories, under the target cluster.
+* Sync/deploy your application to the target cluster using [ArgoCd](https://argocd.viarise.viasat.io/applications)
+* To update the app version/tag, edit the tag info in the `values.yaml` file and make a PR against the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure)  Once merged, Sync/deploy with ArgoCd.
 
 ### Vega GitOps Overview
 * Rocketchat instances in support of Chatbot and Engineering Chat (more use-cases coming) are deployed into the VAP infrastructures using a GitOps model which leverages the ArgoCD tool.
@@ -20,7 +23,7 @@ tl;dr
 ##### Secrets
 * Rocketchat secrets need to be deployed manually and in advance, into the target cluster. There are two kubernetes secrets found in lastpass named `RC-gitOps deployment secrets`
 #### Deployment
-* Deploying into the VAP using the GitOps model requires making PRs to the [vap-infrastructure repo](https://git.viasat.com/vega/vap-infrastructure)
+* Deploying into the VAP using the GitOps model requires making PRs to the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure)
     - The contents of the git repo will represent exactly what we are deploying to the cluster. 
     - The ArgoCD tool monitors the git repo, looks for diffs between what is described in the repo and what is currently deployed in the cluster, and it offers the option to `Sync` the two.  We can also configure Argo to `AutoSync` whenever it detects a diff.
 * There are two git directories per environment where we represent/describe our application in the repo. _Below using our Brazil instance in Preprod as an example:_
