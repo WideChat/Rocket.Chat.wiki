@@ -19,8 +19,8 @@ tl;dr
 * There are two git directories per environment where we represent/describe our application in the repo. _Below using our Brazil instance in Preprod as an example:_
     - Argo initially looks at our [Helm Tennant Config found here](https://git.viasat.com/vega/vap-infrastructure/blob/master/helm-tenant-configs/templates/vega/apps/preprod-ba-messaging.yaml)
         - This yaml file describes our application, gives it a name and a namespace; it tells Argo which cluster to deploy into and where to look for the application configuration files.
-        - We create and commit this file just once when we are first setting up our application with Argo.
-    - The application configuration files are maintained by us and found [here](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/vega/ba-messaging)
+        - NOTE: We create and commit this file just once when we are first setting up our application with Argo.
+    - The application configuration files are maintained by us and found [here](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/vega/ba-messaging). Editing these files will notify ArgoCd that there are changes to be applied to the cluster.
         - `values.yaml` - Used to configure the rocketchat deployment with this [Rocketchat Helm Chart](https://git.viasat.com/vega/rocketchat-helm-v3/tree/master/rocketchat). This chart is officially supported and recommended by the upstream Rocket.Chat team. It creates a Rocketchat `deployment`, a Mongodb `statefulset`, and an `ingress` object into kubernetes.
         - `mongo_backup_all_manifests.yaml` - Describes our mongodb backups using kubernetes `cronjobs`.
         - `custom_resource_defs.yaml` - Describes our network policies (most of which are standardized by VAP) and configures a `servicemonitor` to allow for prometheus scraping.
