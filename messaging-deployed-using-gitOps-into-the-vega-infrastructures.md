@@ -74,4 +74,4 @@ IMPORTANT: **Edit the namespace attribute in EVERY file to match the new namespa
 ##### Preposition secrets
     - mongodb-secret.yaml (needs editing)
     - rocketchat-rocketchat-secret.yaml (needs editing)
-    - tls secret
+    - tls secret (the hostname cert)
