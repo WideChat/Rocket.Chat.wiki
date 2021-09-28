@@ -48,7 +48,7 @@
 
 
 #### Edit specific parameters in the Files
-**Edit the namespace attribute in every file to match the new namespace.**
+IMPORTANT: **Edit the namespace attribute in EVERY file to match the new namespace.**
 
 ##### prod-ba-messaging.yaml
     - `metadata.name`
