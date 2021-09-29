@@ -1,6 +1,8 @@
 ### tl;dr
 * Create a namespace in the target cluster by making a PR to the vap-infrastructure git repo.
-* Preposition/deploy two rocketchat k8s secrets into the target namespace, found in lastpass.
+* Preposition/deploy 2 rocketchat k8s secrets into the target namespace, found in lastpass.
+* Preposition/deploy a tls secret for the hostname being deployed. Example:
+    - `kubectl create secret tls messaging-tls --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace messaging`
 * Make a PR against the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure) which describes your application to be deployed. Place the configuration files in the correct directories, under the target cluster.
 * Sync/deploy your application to the target cluster using [ArgoCd](https://argocd.viarise.viasat.io/applications)
 * To update the app version/tag, edit the tag info in the `values.yaml` file and make a PR against the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure)  Once merged, Sync/deploy with ArgoCd.
@@ -22,6 +24,7 @@
 * Make a PR against the vap-infrastructure repo which defines a new namespace. For example in the preprod environment [HERE](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/veganauts/namespaces) - The VAP support team will need to sync and deploy this to the target cluster.
 ##### Secrets
 * Rocketchat secrets need to be deployed manually and in advance, into the target cluster. There are two kubernetes secrets found in lastpass named `RC-gitOps deployment secrets`
+* You also need to deploy the tls secret which includes the certs for the hostname being deployed.
 #### Deployment
 * Deploying into the VAP using the GitOps model requires making PRs to the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure)
     - The contents of the git repo will represent exactly what we are deploying to the cluster. 
