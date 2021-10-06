@@ -28,10 +28,12 @@
 * There are two kubernetes secrets found in lastpass named `RC-gitOps deployment secrets`
 * You also need to manually deploy the tls secret which includes the certs for the hostname being deployed.
 * You also need to manually deploy the `acc-registry-creds` secret so that we can pull images from ECR in AWS.
-    - We want to use the ACC service account for these authentications. In order to do that you must configure your local machine to use an AWS credentials file that identifies you as the said service account.  The `access-key-ID` and `secret-access-key` can be found in last pass. 
+    - We want to use the ACC service account for these authentications. In order to do that you must configure your local machine to use an AWS credentials file that identifies you as the said service account.  The `access-key-ID` and `secret-access-key` can be found in last pass. Then run: 
 ```
 kubectl create secret docker-registry acc-registry-creds --docker-server=103203072860.dkr.ecr.us-east-1.amazonaws.com --docker-username=AWS --docker-password=$(aws ecr get-login-password) --namespace messaging (NOTE: use the correct namespace)
 ```
+NOTE: Don't forget to revert back to your original AWS credentials file when done with this step.
+
 #### Deployment
 * Deploying into the VAP using the GitOps model requires making PRs to the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure)
     - The contents of the git repo will represent exactly what we are deploying to the cluster. 
