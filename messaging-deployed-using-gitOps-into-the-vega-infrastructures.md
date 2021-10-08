@@ -1,7 +1,7 @@
 ### tl;dr
 * Create a namespace in the target cluster by making a PR to the vap-infrastructure git repo.
 * Preposition/deploy 2 rocketchat k8s secrets into the target namespace, found in lastpass.
-* Preposition/deploy an `acc-registry-creds` secret - used for access to the ACC AWS ECR instance where our images are deployed from. 
+* Preposition/deploy an `ecr-account-info` secret - used by a cronjob to get a token for access to the ACC AWS ECR instance where our images are deployed from. (lastpass/RC-gitOps-ecr-access)
 * Preposition/deploy a tls secret for the hostname being deployed. Example:
     - `kubectl create secret tls messaging-tls --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace messaging`
 * Make a PR against the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure) which describes your application to be deployed. Place the configuration files in the correct directories, under the target cluster.
@@ -24,15 +24,10 @@
 * A namespace needs to be created in the target cluster.
 * Make a PR against the vap-infrastructure repo which defines a new namespace. For example in the preprod environment [HERE](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/veganauts/namespaces) - The VAP support team will need to sync and deploy this to the target cluster.
 ##### Secrets
-**Rocketchat secrets need to be deployed manually and in advance, into the target cluster. This is a one time operation when you first deploy the namespace.**
+**Rocketchat, mongodb, and ecr secrets need to be deployed manually and in advance, into the target cluster. This is a one time operation when you first deploy the namespace.**
 * There are two kubernetes secrets found in lastpass named `RC-gitOps deployment secrets`
 * You also need to manually deploy the tls secret which includes the certs for the hostname being deployed.
-* You also need to manually deploy the `acc-registry-creds` secret so that we can pull images from ECR in AWS.
-    - We want to use the ACC service account for these authentications. In order to do that you must configure your local machine to use an AWS credentials file that identifies you as the said service account.  The `access-key-ID` and `secret-access-key` can be found in last pass. Then run: 
-```
-kubectl create secret docker-registry acc-registry-creds --docker-server=103203072860.dkr.ecr.us-east-1.amazonaws.com --docker-username=AWS --docker-password=$(aws ecr get-login-password) --namespace messaging (NOTE: use the correct namespace)
-```
-NOTE: Don't forget to revert back to your original AWS credentials file when done with this step.
+* You also need to manually deploy the `ecr-account-info` secret so that we can pull images from ECR in AWS. Found in lastpass/RC-gitops-ecr-access
 
 #### Deployment
 * Deploying into the VAP using the GitOps model requires making PRs to the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure)
