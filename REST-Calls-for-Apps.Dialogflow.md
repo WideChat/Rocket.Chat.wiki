@@ -196,7 +196,7 @@ curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
 `${ URL }/api/apps/appname/${ name }/settings/ ${ settingId }/ ${ agentName }`
 
 #### Type: 
-POST
+PUT
 
 #### URL parameters:
 | Parameter | Description                         | Example Value |
@@ -216,7 +216,7 @@ POST
 
 | Parameter | Description                         | Example Value |
 |-----------|-------------------------------------|---------------|
-| value      | New value of the setting| ``` { ``` <br /> ```"project_id": "", ``` <br /> ```      "client_email": "",``` <br /> ```"agent_id": "",``` <br /> ```"agent_region": "",``` <br /> ```"agent_default_language": "EN",``` <br /> ``` "environment_id": "",``` <br /> ``` "private_key": "",``` <br /> ``` "agent_version": ""``` <br /> ``` }```   |
+| value      | New value of the target agent| ``` { ``` <br /> ```"project_id": "", ``` <br /> ```      "client_email": "",``` <br /> ```"agent_id": "",``` <br /> ```"agent_region": "",``` <br /> ```"agent_default_language": "EN",``` <br /> ``` "environment_id": "",``` <br /> ``` "private_key": "",``` <br /> ``` "agent_version": ""``` <br /> ``` }```   |
 
 
 #### Returns: 
@@ -228,5 +228,45 @@ curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
      -H "X-User-Id: aobEdbYhXfu5hkeqG" \
      -H "Content-type: application/json" \
      http://localhost:3000/api/apps/appname/Dialogflow/settings/dialogflow_bot_list_config/mexico-bot  \
+     -d '{ "value": { ... } }'
+```
+
+2. ### For `addAgentConfig`:
+
+`${ URL }/api/apps/appname/${ name }/settings/ ${ settingId }/add-agent`
+
+#### Type: 
+POST
+
+#### URL parameters:
+| Parameter | Description                         | Example Value |
+|-----------|-------------------------------------|---------------|
+| name      | Name of the App whose ID we request | Dialogflow    |
+| settingID      | Id of the setting  | dialogflow_bot_list_config  |
+| agentName      | Name of the new agent to add in JSON  | mexico_agent  |
+
+#### Head parameters:
+
+| Parameter | Description                         | Example Value |
+|-----------|-------------------------------------|---------------|
+| X-User-Id      | Authorization token granted upon login | 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq    |
+| X-Auth-Token      |  User Id granted upon login | aobEdbYhXfu5hkeqG    |
+
+#### Body parameters:
+
+| Parameter | Description                         | Example Value |
+|-----------|-------------------------------------|---------------|
+| value      | New agent |``` { ``` <br /> ```"project_id": "", ``` <br /> ```      "client_email": "",``` <br /> ```"agent_id": "",``` <br /> ```"agent_region": "",``` <br /> ```"agent_default_language": "EN",``` <br /> ``` "environment_id": "",``` <br /> ``` "private_key": "",``` <br /> ``` "agent_version": ""``` <br /> ``` }```   |
+
+
+#### Returns: 
+`{ success: true }`
+
+#### Example Call:
+```
+curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
+     -H "X-User-Id: aobEdbYhXfu5hkeqG" \
+     -H "Content-type: application/json" \
+     http://localhost:3000/api/apps/appname/Dialogflow/settings/dialogflow_bot_list_config/add-agent  \
      -d '{ "value": { ... } }'
 ```
