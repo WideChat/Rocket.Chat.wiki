@@ -233,7 +233,7 @@ curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
 
 2. ### For `addAgentConfig`:
 
-`${ URL }/api/apps/appname/${ name }/settings/ ${ settingId }/add-agent`
+`${ URL }/api/apps/appname/${ name }/settings/ ${ settingId }/ $ { agentName }`
 
 #### Type: 
 POST
