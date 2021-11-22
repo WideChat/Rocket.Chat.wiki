@@ -231,3 +231,69 @@ curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
      http://localhost:3000/api/apps/appname/Dialogflow/settings/agents/mexico_agent  \
      -d '{ "value": { ... } }'
 ```
+
+3. ### For `getAgentConfig`:
+
+`${ URL }/api/apps/appname/${ name }/settings/ ${ settingId }/ $ { agentName }`
+
+#### Type: 
+GET
+
+#### URL parameters:
+| Parameter | Description                         | Example Value |
+|-----------|-------------------------------------|---------------|
+| name      | Name of the App whose ID we request | Dialogflow    |
+| settingID      | Id of the setting  | agents  |
+| agentName      | Name of the new agent to get from JSON  | mexico_agent  |
+
+#### Head parameters:
+
+| Parameter | Description                         | Example Value |
+|-----------|-------------------------------------|---------------|
+| X-User-Id      | Authorization token granted upon login | 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq    |
+| X-Auth-Token      |  User Id granted upon login | aobEdbYhXfu5hkeqG    |
+
+
+#### Returns: 
+`{ mexico_agent: { ... } }`
+
+#### Example Call:
+```
+curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
+     -H "X-User-Id: aobEdbYhXfu5hkeqG" \
+     -H "Content-type: application/json" \
+     http://localhost:3000/api/apps/appname/Dialogflow/settings/agents/mexico_agent  
+```
+
+4. ### For `deleteAgentConfig`:
+
+`${ URL }/api/apps/appname/${ name }/settings/ ${ settingId }/ $ { agentName }`
+
+#### Type: 
+DELETE
+
+#### URL parameters:
+| Parameter | Description                         | Example Value |
+|-----------|-------------------------------------|---------------|
+| name      | Name of the App whose ID we request | Dialogflow    |
+| settingID      | Id of the setting  | agents  |
+| agentName      | Name of the new agent to delete from JSON  | mexico_agent  |
+
+#### Head parameters:
+
+| Parameter | Description                         | Example Value |
+|-----------|-------------------------------------|---------------|
+| X-User-Id      | Authorization token granted upon login | 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq    |
+| X-Auth-Token      |  User Id granted upon login | aobEdbYhXfu5hkeqG    |
+
+
+#### Returns: 
+`{ success: true }`
+
+#### Example Call:
+```
+curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
+     -H "X-User-Id: aobEdbYhXfu5hkeqG" \
+     -H "Content-type: application/json" \
+     http://localhost:3000/api/apps/appname/Dialogflow/settings/agents/mexico_agent  
+```
