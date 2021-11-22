@@ -81,7 +81,7 @@ POST
 | Parameter | Description                         | Example Value |
 |-----------|-------------------------------------|---------------|
 | appId      | Id of the App |  21b7d3ba-031b-41d9-8ff2-fbbfa081ae90 |
-| settingID      | Id of the setting  | dialogflow_bot_list_config  |
+| settingID      | Id of the setting  | agents  |
 
 #### Head parameters:
 
@@ -105,7 +105,7 @@ POST
 curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
      -H "X-User-Id: aobEdbYhXfu5hkeqG" \
      -H "Content-type: application/json" \
-     http://localhost:3000/api/apps/21b7d3ba-031b-41d9-8ff2-fbbfa081ae90/settings/dialogflow_bot_list_config  \
+     http://localhost:3000/api/apps/21b7d3ba-031b-41d9-8ff2-fbbfa081ae90/settings/agents  \
      -d '{ "value": { ... } }'
 ```
 
@@ -120,7 +120,7 @@ POST
 | Parameter | Description                         | Example Value |
 |-----------|-------------------------------------|---------------|
 | name      | Name of the App whose ID we request | Dialogflow    |
-| settingID      | Id of the setting  | dialogflow_bot_list_config  |
+| settingID      | Id of the setting  | agents  |
 
 #### Head parameters:
 
@@ -144,7 +144,7 @@ POST
 curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
      -H "X-User-Id: aobEdbYhXfu5hkeqG" \
      -H "Content-type: application/json" \
-     http://localhost:3000/api/apps/appname/Dialogflow/settings/dialogflow_bot_list_config  \
+     http://localhost:3000/api/apps/appname/Dialogflow/settings/agents  \
      -d '{ "value": { ... } }'
 ```
 
@@ -163,7 +163,7 @@ PUT
 | Parameter | Description                         | Example Value |
 |-----------|-------------------------------------|---------------|
 | name      | Name of the App whose ID we request | Dialogflow    |
-| settingID      | Id of the setting  | dialogflow_bot_list_config  |
+| settingID      | Id of the setting  | agents  |
 | agentName      | Name of the target agent in JSON  | mexico_agent  |
 
 #### Head parameters:
@@ -188,7 +188,7 @@ PUT
 curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
      -H "X-User-Id: aobEdbYhXfu5hkeqG" \
      -H "Content-type: application/json" \
-     http://localhost:3000/api/apps/appname/Dialogflow/settings/dialogflow_bot_list_config/mexico-bot  \
+     http://localhost:3000/api/apps/appname/Dialogflow/settings/agents/mexico-bot  \
      -d '{ "value": { ... } }'
 ```
 
@@ -203,7 +203,7 @@ POST
 | Parameter | Description                         | Example Value |
 |-----------|-------------------------------------|---------------|
 | name      | Name of the App whose ID we request | Dialogflow    |
-| settingID      | Id of the setting  | dialogflow_bot_list_config  |
+| settingID      | Id of the setting  | agents  |
 | agentName      | Name of the new agent to add in JSON  | mexico_agent  |
 
 #### Head parameters:
@@ -228,6 +228,6 @@ POST
 curl -H "X-Auth-Token : 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" \
      -H "X-User-Id: aobEdbYhXfu5hkeqG" \
      -H "Content-type: application/json" \
-     http://localhost:3000/api/apps/appname/Dialogflow/settings/dialogflow_bot_list_config/add-agent  \
+     http://localhost:3000/api/apps/appname/Dialogflow/settings/agents/mexico_agent  \
      -d '{ "value": { ... } }'
 ```
