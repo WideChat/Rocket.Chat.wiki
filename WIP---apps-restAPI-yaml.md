@@ -1,3 +1,4 @@
+```
 openapi: 3.1.0
 info:
   title: rc_app_api
@@ -2359,3 +2360,4 @@ components:
 security:
   - X-User-Id: []
   - API Key - 2: []
+```
