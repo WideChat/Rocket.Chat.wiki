@@ -1336,7 +1336,7 @@ paths:
                     Saleforce Live Agent Integration: 0d3ac5b3-dd0b-43d3-924a-5a7433902589
                     Dialogflow: 21b7d3ba-031b-41d9-8ff2-fbbfa081ae90
                     success: true
-                Get with appName === "Dialogflow":
+                Get with appName === "Dialogflow" Query Param:
                   value:
                     Dialogflow: 21b7d3ba-031b-41d9-8ff2-fbbfa081ae90
                     success: true
