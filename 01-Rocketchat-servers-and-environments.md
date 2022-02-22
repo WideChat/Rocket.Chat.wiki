@@ -9,6 +9,3 @@
 
 ### Secret Registration
 Normal new user registration has been disabled in many of our servers. This is to protect from random users on the internet signing up on our service. 
-
-#### However you can still register a new account from a secret url
-* `<hostname>/register/secret_registration`
