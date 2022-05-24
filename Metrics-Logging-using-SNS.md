@@ -1,6 +1,11 @@
 ## Goal
 To push metrics and event data from the Livechat widget and RC Apps to SNS Topic(Ciao Analytics Service).
 
+#### Links
+Frontend Analytics Wiki: https://wiki.viasat.com/pages/viewpage.action?spaceKey=ACC&title=Frontend+Analytics
+
+Analytics, Monitoring, and Alerting Wiki: https://wiki.viasat.com/display/ACC/Analytics%2C+Monitoring%2C+and+Alerting
+
 ## Diagram
 
 ![Metrics Logging SNS](https://user-images.githubusercontent.com/18264684/170033271-bcc471fb-8558-4b1f-9796-436b5ab047f5.png)
