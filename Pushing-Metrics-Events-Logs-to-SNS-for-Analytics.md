@@ -21,7 +21,7 @@ The Livechat widget and RC Apps will communicate with the Rocket.Chat server and
 
 
 ### LiveChat Widget
-* Livechat widget communicates to Rocket.Server using Websocket(using Rocket.chat.js.sdk) and REST APIs. For this use case, It's better to use Websocket instead of REST because it's fast.
+* Livechat widget communicates to Rocket.Server using Websocket/REST APIs(using Rocket.chat.js.sdk). For this use case, we will use REST API.
 * Server uses AnalyticsLogger to push data.
 
 ### RC App
