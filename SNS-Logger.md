@@ -15,3 +15,65 @@ example:
 "timestamp": 1651688848191  - source
 }
 ```
+
+# Events 
+```
+// Key
+// Each actual event has only one Category, one Action, and one Property
+{
+	"Category": [
+		{"Action1": [
+			{"Property": "p1"},
+			{"Property": "p2"}
+		]},
+		{"Action2": [
+			{"Property": "p1"},
+			{"Property": "p2"}
+		]}
+	]
+}
+
+---------------------------------------------
+
+// Representation of all possible Rocketchat events
+{
+  "Chat Session": [
+  	{"closed": [
+  		{"close_method": "agent"},  <- SF.app?
+  		{"close_method": "chat window"},  <- Widget
+  		{"close_method": "timeout"},  <- SF.app?
+  	]}
+  ],
+
+  "Escalation": [
+  	{"attempted": []}, <- DF.app?
+  	{"failed": [
+  		{"failure_reason": "outside service hours"}, <- DF.app?
+  		{"failure_reason": "no agents available"}, <- DF.app?
+  		{"failure_reason": "network/app error"} <- DF.app?
+	]},
+  	{"successful": [
+  		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app?
+  	]}
+  ],
+
+  "Agent Transfer": [
+  	{"successful": []} <- SF.app?
+  ],
+
+  "Transcript Download": [
+  	{"selected": []} <- Widget
+  ],
+  
+ "Survey": [
+      {"link_clicked": []}  <- Widget
+  ],
+
+  "Window": [ <- re-name this "Tab"?  Not in Tracking Plan?
+     {"opened": [
+          {"session_id": "XXXXXXX"}  <- Widget 
+      ]},
+     {"closed": []} <- Widget??
+  ]
+ }
+```
