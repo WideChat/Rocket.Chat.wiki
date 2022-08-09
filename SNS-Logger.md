@@ -42,7 +42,8 @@ example:
   		{"close_method": "agent"},  <- SF.app?
   		{"close_method": "chat window"},  <- Widget
   		{"close_method": "timeout"},  <- SF.app?
-  	]}
+  	]},
+       {"started": [{}]}
   ],
 
   "Escalation": [
