@@ -1,8 +1,10 @@
 # Payload
 
-example:
+Subject = 'RC'
+MessageGroupId = '<RC Site Name or RC Site Url TBD>'
+
 ```
-{
+message = {
 "dialogflowAgentId": "b5983b72-cac6-4f85-b9d0-be61e543dfe6", - logger
 
 "roomId": "be61e543dfe6:wqbFXoeX2kdSZhSyi", - source
