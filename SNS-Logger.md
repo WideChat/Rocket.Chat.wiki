@@ -1,7 +1,9 @@
 # Payload
 
 Subject = `RC`
+
 TopicArn = `value configured in the Admin/Omnichannel/Analytics UI`
+
 MessageGroupId = `RC Site Name or RC Site Url TBD`
 
 ```
