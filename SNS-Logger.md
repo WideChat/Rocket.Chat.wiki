@@ -1,8 +1,8 @@
 # Payload
 
-Subject = 'RC'
+Subject = `RC`
 
-MessageGroupId = '<RC Site Name or RC Site Url TBD>'
+MessageGroupId = `RC Site Name or RC Site Url TBD`
 
 ```
 message = {
