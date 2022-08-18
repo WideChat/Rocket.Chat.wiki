@@ -19,6 +19,8 @@ NOTE: Currently we always run these tests before deploying any new versions to p
 # Running Cypress
 You will be running cypress from within the WideChat/Rocket.Chat.IntegrationTests/cypress directory. The tests are configured to run against a prepositioned test widget in AWS that is pointing at http://localhost:3000 and set to use the `test-bot` omnichannel department. 
 
+NOTE: The WideChat/Rocket.Chat.IntegrationTests repo is just a manually ported copy of the Viasat hosted repo we use in production. Any test development happens against the Viasat hosted repo.  If we want to start developing tests here we will need to track new tests and port them back to Viasat.
+
 ## Run against your RC instance
 * Follow the README to start cypress on your local machine
 * In the search bar search `test_bot` and it will display only the testbot test cases
