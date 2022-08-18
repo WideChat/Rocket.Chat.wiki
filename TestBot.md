@@ -8,7 +8,7 @@ NOTE: Currently we always run these tests before deploying any new versions to p
 # Requirements
 * A test RC server running on localhost
     * A user on the server `test-bot` with `bot` and `livechat-agent` permissions
-    * An Omnichannel Department confgured name `test-bot` that uses the agent named `test-bot`
+    * An Omnichannel Department confgured named `test-bot` that uses the agent named `test-bot`
 * Dialogflow.app and Salesforce.app instal led on the RC server
     * The DF.app configured to talk to the testbot
         * Eric can provide the config.json offline, and it will be configured with Agent Name == `test-bot`
