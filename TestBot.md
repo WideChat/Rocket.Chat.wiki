@@ -2,6 +2,7 @@ This wiki describes how to configure your local RC server during development to 
 * The testbot and sf_emulator are designed to test most of the features in Rocketchat, Dialogflow.app, and Salesforce.app that are required for our end to end production environment. i.e. timer_payloads, escalations, UI issues like agent icons, survey link, close chat behavior, etc...
 * We use this as a regression test, and when we add new features we add new tests to verify that the features work as designed.
 * It is a good idea to run these tests especially after catchup merges, refactors, etc..
+
 NOTE: Currently we always run these tests before deploying any new versions to prod
 
 # Requirements
