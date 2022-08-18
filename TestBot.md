@@ -29,4 +29,6 @@ NOTE: The WideChat/Rocket.Chat.IntegrationTests repo is just a manually ported c
 
 TODO: EAR>> how to handle VA test..  just remove it?
 
+TODO: Provide the testbot wiki which describes the tests available on the bot?
+
 
