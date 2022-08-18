@@ -29,3 +29,6 @@ You will be running cypress from within the WideChat/Rocket.Chat.IntegrationTest
 * Select 'Run integration tests' and your tests will commence
 
 
+TODO: EAR>> how to handle VA test..  just remove it?
+
+
