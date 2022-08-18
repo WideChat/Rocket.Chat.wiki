@@ -15,15 +15,11 @@ NOTE: Currently we always run these tests before deploying any new versions to p
     * The SF.app configured to talk to the salesforce emulator
         * Eric can provide the configs offline
 * The [WideChat/Rocket.Chat.IntegrationTests](https://github.com/WideChat/Rocket.Chat.IntegrationTests) repo synced on your local machine
-* You must create a test widget that points to your RC server and is configured to use your test-bot omnichannel department
-    * TODO example widget.html here
 
 # Running Cypress
-You will be running cypress from within the WideChat/Rocket.Chat.IntegrationTests `cypress` directory.
+You will be running cypress from within the WideChat/Rocket.Chat.IntegrationTests `cypress` directory. The tests are configured to run against a prepositioned test widget in AWS that is pointing at http://localhost:3000 and set to use the `test-bot` omnichannel department. 
 
 ## Run against your RC instance
-* Edit the cypress/cypress.json file
-    * test_bot_link: <your widget location> ## EAR>> Verify this will work with a file or if it needs http
 * Follow the README to start cypress on your local machine
 * In the search bar search `test_bot` and it will display only the testbot test cases
 * Select 'Run integration tests' and your tests will commence
