@@ -48,7 +48,7 @@ Message = {
   		{"close_method": "chat window"},  <- Widget
   		{"close_method": "timeout"},  <- SF.app?
   	]},
-       {"started": [{}]}
+       {"started": [{}]} <- DF.app
   ],
 
   "Escalation": [
