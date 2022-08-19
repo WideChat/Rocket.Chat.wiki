@@ -54,12 +54,17 @@ Message = {
   "Escalation": [
   	{"attempted": []}, <- DF.app?
   	{"failed": [
-  		{"failure_reason": "outside service hours"}, <- DF.app?
-  		{"failure_reason": "no agents available"}, <- DF.app?
+  		{"failure_reason": "outside service hours"}, <- DF.app? - currently not available TODO later.
+  		{"failure_reason": "no agents available"}, <- SF.app? - currently represents service hours and any other reason.
+  		{"failure_reason": "salesforce error"}, <- SF.app?  InternalServer Error / Salesforce configuration error
+  		{"failure_reason": "network/app error"}, <- SF.app? - can we distinguish between this error from SF vs. DF?
   		{"failure_reason": "network/app error"} <- DF.app?
+                {"failure_reason": "invalid target department"} <- DF.app?
+  		{"failure_reason": "same target department"} <- DF.app?
+  		{"failure_reason": "liveagent bot offline or disabled"} <- DF.app?
 	]},
   	{"successful": [
-  		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app?
+  		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app? - how do we get this?
   	]}
   ],
 
