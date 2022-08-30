@@ -24,7 +24,7 @@ Message = {
 # Events 
 ```
 // Key
-// Each actual event has only one Category, one Action, and one Property
+// Each actual event has only one Category, one Action, and any number of Properties
 {
 	"Category": [
 		{"Action1": [
@@ -64,7 +64,8 @@ Message = {
   		{"failure_reason": "liveagent bot offline or disabled"} <- DF.app
 	]},
   	{"successful": [
-  		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app - queue_time still TODO, how do we get this?
+  		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app? TODO, how do we get this?
+                    {"sf_chat_key": "<sessionId from SF payload>"} <- SF.app? - this event actually has two properties
   	]}
   ],
 
