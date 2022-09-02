@@ -7,8 +7,10 @@ NOTE: Currently we always run these tests before deploying any new versions to p
 
 # Requirements
 * A test RC server running on localhost
-    * A user on the server `test-bot` with `bot` and `livechat-agent` permissions
+    * A user on the server: `test-bot` with username: `test-bot` with permsissions: `bot` and `livechat-agent`.
+    * A user on the server: `Viasat Virtual Assistant` with username: `liveagent` with permissions: `bot` and `livechat-agent`.
     * An Omnichannel Department confgured named `test-bot` that uses the agent named `test-bot`
+    * An Omnichannel Department configured named 'Viasat Customer Support' that uses the agent with username `liveagent`.
 * Dialogflow.app and Salesforce.app instal led on the RC server
     * The DF.app configured to talk to the testbot
         * Eric can provide the config.json offline, and it will be configured with Agent Name == `test-bot`
@@ -17,7 +19,7 @@ NOTE: Currently we always run these tests before deploying any new versions to p
 * The [WideChat/Rocket.Chat.IntegrationTests](https://github.com/WideChat/Rocket.Chat.IntegrationTests) repo synced on your local machine
 
 # Running Cypress
-You will be running cypress from within the WideChat/Rocket.Chat.IntegrationTests/cypress directory. The tests are configured to run against a prepositioned test widget in AWS that is pointing at http://localhost:3000 and set to use the `test-bot` omnichannel department. 
+You will be running cypress from within the WideChat/Rocket.Chat.IntegrationTests/cypress directory. The tests are configured to run against a prepositioned test widget in AWS that is pointing at a Rocketchat instance running on http://localhost:3000 and set to use the `test-bot` omnichannel department. 
 
 NOTE: The WideChat/Rocket.Chat.IntegrationTests repo is just a manually ported copy of the Viasat hosted repo we use in production. Any test development happens against the Viasat hosted repo.  If we want to start developing tests here we will need to track new tests and port them back to Viasat.
 
@@ -25,10 +27,4 @@ NOTE: The WideChat/Rocket.Chat.IntegrationTests repo is just a manually ported c
 * Follow the README to start cypress on your local machine
 * In the search bar search `test_bot` and it will display only the testbot test cases
 * Select 'Run integration tests' and your tests will commence
-
-
-TODO: EAR>> how to handle VA test..  just remove it?
-
-TODO: Provide the testbot wiki which describes the tests available on the bot?
-
 
