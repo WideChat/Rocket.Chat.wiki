@@ -47,6 +47,7 @@ Message = {
   		{"close_method": "agent"},  <- SF.app
   		{"close_method": "chat window"},  <- Widget
   		{"close_method": "timeout"},  <- SF.app
+                {"close_method": "visitor_abandonment"}  <- RC core?
   	]},
        {"started": [{}]} <- DF.app
   ],
