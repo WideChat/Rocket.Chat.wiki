@@ -17,7 +17,7 @@ Message = {
 "properties": {"failure_reason": "no agent available"}, - source
 "eventType": "customerAction/session", # this label for actions taken by the visitor only.  Others are "session" (timeout, agent closes, anything the visitor did not touch) - source
 
-"timestamp": 1651688848191  - source
+"timestamp": "2022-09-26T17:50:47.225Z"  - source
 }
 ```
 
