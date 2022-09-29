@@ -2,7 +2,7 @@
 
 Subject = `RC`
 
-TopicArn = '<sns_arn_topic> (attribute value in the df_config.json, one per DF.agent in the DF.app)'
+TopicArn = `<sns_arn_topic>` (attribute value in the df_config.json, one per DF.agent in the DF.app)
 
 MessageGroupId = `RC Site Name or RC Site Url TBD`
 
