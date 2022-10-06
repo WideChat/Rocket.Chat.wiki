@@ -46,6 +46,7 @@
   4. Add `bot` and `livechat-agent` Roles from the dropdown.
   5. Click on save.
   6. Repeat from **Step 2** for **Salesforce Bot**
+  7. Go to `Omnichannel -> Agents` and change the `Livechat Status` to Available for both the bots.
 
 ## Configure Omnichannel
 
