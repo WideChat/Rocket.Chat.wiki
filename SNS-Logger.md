@@ -84,6 +84,10 @@ Message = {
   	{"successful": []} <- SF.app
   ],
 
+  "Agent Disconnect": [
+        {"triggered": []} <- SF.app?
+  ],
+
   "Transcript Download": [
   	{"selected": []} <- Widget
   ],
