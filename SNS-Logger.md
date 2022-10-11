@@ -49,6 +49,8 @@ Message = {
   		{"close_method": "timeout"},  <- SF.app
                 {"close_method": "visitor_abandonment"}  <- RC core?
                 {"close_method": "df_bot"} <- ?? - maybe DF.app?
+                {"close_method": "expired_session"} <- SF.app
+                {"close_method": "liveagent_disconnected"} <- SF.app
   	]},
        {"started": [{}]} <- DF.app
   ],
@@ -64,6 +66,13 @@ Message = {
                 {"failure_reason": "invalid target department"} <- DF.app
   		{"failure_reason": "same target department"} <- DF.app
   		{"failure_reason": "liveagent bot offline or disabled"} <- DF.app
+		{"failure_reason": “liveagent session id error"} <- SF.app
+		{"failure_reason": “error in liveagent request"} <- SF.app
+		{"failure_reason": “error in checking liveagent response”} <- SF.app
+		{"failure_reason": “error in liveagent response”} <- SF.app
+		{"failure_reason": “salesforce internal failure"} <- SF.app
+		{"failure_reason": “invalid app configuration"} <- SF.app
+		{"failure_reason": “salesforce chat API not found"} <- SF.app
 	]},
   	{"successful": [
   		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app? TODO, how do we get this?
