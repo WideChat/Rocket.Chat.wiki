@@ -51,6 +51,7 @@ Message = {
                 {"close_method": "df_bot"} <- ?? - maybe DF.app?
                 {"close_method": "expired_session"} <- SF.app
                 {"close_method": "liveagent_disconnected"} <- SF.app
+                {"close_method": "escalation_failure"}  <- ??
   	]},
        {"started": [{}]} <- DF.app
   ],
