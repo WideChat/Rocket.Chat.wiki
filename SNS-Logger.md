@@ -73,7 +73,7 @@ Message: {
 	]},
   	{"successful": [
   		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app? TODO, how do we get this?
-                    {"sf_chat_key": "<sessionId from SF payload>"} <- SF.app this event actually has two properties
+                {"sf_chat_key": "<sessionId from SF payload>"} <- SF.app this event actually has two properties
   	]}
   ],
 
