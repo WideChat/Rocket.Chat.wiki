@@ -82,7 +82,7 @@ Message: {
   ],
 
   "Agent Disconnect": [
-        {"triggered": []} <- SF.app?
+        {"triggered": []} <- SF.app
   ],
 
   "Transcript Download": [
