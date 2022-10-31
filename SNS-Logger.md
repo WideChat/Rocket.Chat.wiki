@@ -1,13 +1,9 @@
 # Payload
-
-Subject = `RC`
-
-TopicArn = `<sns_arn_topic>` (attribute value in the df_config.json, one per DF.agent in the DF.app)
-
-MessageGroupId = `RC Site Name or RC Site Url TBD`
-
 ```
-Message = {
+Subject: 'RC'
+TopicArn: `<sns_arn_topic>` (attribute value in the df_config.json, one per DF.agent in the DF.app)
+MessageGroupId: `<RC Site Url>`
+Message: {
 "dialogflowAgentId": "b5983b72-cac6-4f85-b9d0-be61e543dfe6", - logger
 
 "roomId": "be61e543dfe6:wqbFXoeX2kdSZhSyi", - source
@@ -77,7 +73,7 @@ Message = {
 	]},
   	{"successful": [
   		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app? TODO, how do we get this?
-                    {"sf_chat_key": "<sessionId from SF payload>"} <- SF.app? - this event actually has two properties
+                    {"sf_chat_key": "<sessionId from SF payload>"} <- SF.app this event actually has two properties
   	]}
   ],
 
