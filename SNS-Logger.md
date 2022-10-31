@@ -72,7 +72,7 @@ Message: {
 		{"failure_reason": “salesforce chat API not found"} <- SF.app
 	]},
   	{"successful": [
-  		{"queue_time": "<duration visitor waited in queue before being paired with live agent>"} <- SF.app - RC has it's own timer
+  		{"queue_time": "<seconds the visitor waited in queue before being paired with live agent>"} <- SF.app - RC has it's own timer
                 {"sf_chat_key": "<sessionId from SF payload>"} <- SF.app this event actually has two properties
   	]}
   ],
