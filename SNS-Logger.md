@@ -4,16 +4,16 @@ Subject: 'RC'
 TopicArn: `<sns_arn_topic>` (attribute value in the df_config.json, one per DF.agent in the DF.app)
 MessageGroupId: `<RC Site Url>`
 Message: {
-"dialogflowAgentId": "b5983b72-cac6-4f85-b9d0-be61e543dfe6", - logger
+"dialogflowAgentId": "b5983b72-cac6-4f85-b9d0-be61e543dfe6", - added by the logger itself.
 
-"roomId": "be61e543dfe6:wqbFXoeX2kdSZhSyi", - source
+"roomId": "be61e543dfe6:wqbFXoeX2kdSZhSyi", 
 "tabId": "xxxxx" - This will only be added to events sent from the widget, otherwise it will be empty string. 
-"category": "Agent Transfer", - source
-"action": "failed", - source
-"properties": {"failure_reason": "no agent available"}, - source
-"eventType": "customerAction/session", # this label for actions taken by the visitor only.  Others are "session" (timeout, agent closes, anything the visitor did not touch) - source
+"category": "Agent Transfer",
+"action": "failed",
+"properties": {"failure_reason": "no agent available"},
+"eventType": "customerAction/session", # this label for actions taken by the visitor only.  Others are "session" (timeout, agent closes, anything the visitor did not touch)
 
-"timestamp": "2022-09-26T17:50:47.225Z"  - source
+"timestamp": "2022-09-26T17:50:47.225Z"
 }
 ```
 
