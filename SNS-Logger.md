@@ -7,7 +7,7 @@ Message: {
 "dialogflowAgentId": "b5983b72-cac6-4f85-b9d0-be61e543dfe6", - logger
 
 "roomId": "be61e543dfe6:wqbFXoeX2kdSZhSyi", - source
-"tabId": "xxxxx" - source
+"tabId": "xxxxx" - This will only be added to events sent from the widget, otherwise it will be empty string. 
 "category": "Agent Transfer", - source
 "action": "failed", - source
 "properties": {"failure_reason": "no agent available"}, - source
