@@ -1,7 +1,6 @@
 ### tl;dr
 * Create a namespace in the target cluster by making a PR to the vap-infrastructure git repo.
 * Preposition/deploy 2 rocketchat k8s secrets into the target namespace, found in lastpass.
-* Preposition/deploy an `ecr-account-info` secret - used by a cronjob to get a token for access to the ACC AWS ECR instance where our images are deployed from. (lastpass/RC-gitOps-ecr-access)
 * Preposition/deploy a tls secret for the hostname being deployed. Example:
     - `kubectl create secret tls messaging-tls --cert=./secrets/messaging-vega-dev-viasat-io-bundle.crt --key=./secrets/messaging-vega-dev-key.key --namespace messaging`
 * Make a PR against the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure) which describes your application to be deployed. Place the configuration files in the correct directories, under the target cluster.
