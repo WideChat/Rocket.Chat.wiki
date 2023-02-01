@@ -22,11 +22,10 @@
 ##### Namespace
 * A namespace needs to be created in the target cluster.
 * Make a PR against the vap-infrastructure repo which defines a new namespace. For example in the preprod environment [HERE](https://git.viasat.com/vega/vap-infrastructure/tree/master/aws-use1-vega-preprod/veganauts/namespaces) - The VAP support team will need to sync and deploy this to the target cluster.
-##### Secrets (4 total)
+##### Secrets (3 total)
 **Rocketchat, mongodb, and ecr secrets need to be deployed manually and in advance, into the target cluster. This is a one time operation when you first deploy the namespace.**
 * There are two kubernetes secrets found in lastpass named `RC-gitOps deployment secrets`
 * You also need to manually deploy the tls secret which includes the certs for the hostname being deployed.
-* You also need to manually deploy the `ecr-account-info` secret so that we can pull images from ECR in AWS. Found in lastpass/RC-gitops-ecr-access
 
 #### Deployment
 * Deploying into the VAP using the GitOps model requires making PRs to the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure)
