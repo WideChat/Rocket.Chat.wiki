@@ -7,6 +7,10 @@
 * Sync/deploy your application to the target cluster using [ArgoCd](https://argocd.viarise.viasat.io/applications)
 * To update the app version/tag, edit the tag info in the `values.yaml` file and make a PR against the [vap-infrastructure git repo](https://git.viasat.com/vega/vap-infrastructure)  Once merged, Sync/deploy with ArgoCd.
 
+NOTE: Since the 5.1 upstream catchup merge with Rocketchat, mongodb will use changeStreams instead of oplog. In order to do that the RC db user must have admin permissions:
+* To do this, after a successful deployment, you need to manually change the mongodb secret for `mongo-uri` in Rancher to use the same user and authSource as the current `mongo-oplog-uri` - and then restart the RC server.
+* This is not optimal gitOps best practice, but since it is a one-time configuration, and RC will shortly be retired in our tech stack, it will suffice. 
+
 ### Vega GitOps Overview
 * Rocketchat instances in support of Chatbot and Engineering Chat (more use-cases coming) are deployed into the VAP infrastructures using a GitOps model which leverages the ArgoCD tool.
     - [VAP documentation](https://wiki.viasat.com/display/VEGA/Core+Infrastructure)
